@@ -1,0 +1,3039 @@
+{
+ "meta": {
+  "version": 1,
+  "tabelle": "voraussetzung",
+  "laufzeit_s": 138,
+  "python": "3.14.6",
+  "numpy": "2.5.3",
+  "zufall": "numpy default_rng(SeedSequence([Zufalls-Seed, Zweck]))"
+ },
+ "stichprobe": {
+  "grundfall_C_5": [
+   {
+    "erholt": 5,
+    "n": 5,
+    "verloren": 42.6,
+    "anteil": 0.008469058966561974,
+    "versuche_spaet": 1.0
+   },
+   {
+    "erholt": 5,
+    "n": 5,
+    "verloren": 39.6,
+    "anteil": 0.00781335904849904,
+    "versuche_spaet": 1.0
+   },
+   {
+    "erholt": 0,
+    "n": 5,
+    "verloren": 4346.6,
+    "anteil": 0.8599893475645564,
+    "versuche_spaet": 3.887417802197475
+   }
+  ]
+ },
+ "zellen": [
+  {
+   "service": "exp",
+   "c": 3,
+   "rho": 0.5,
+   "D": 3.0,
+   "aufgeben": "nichts",
+   "erholt": 0,
+   "anteil": 0.9898146643859761
+  },
+  {
+   "service": "exp",
+   "c": 3,
+   "rho": 0.5,
+   "D": 3.0,
+   "aufgeben": "wartende",
+   "erholt": 5,
+   "anteil": 0.17642585420841322
+  },
+  {
+   "service": "exp",
+   "c": 3,
+   "rho": 0.5,
+   "D": 3.0,
+   "aufgeben": "alles",
+   "erholt": 5,
+   "anteil": 0.013100638930087977
+  },
+  {
+   "service": "exp",
+   "c": 3,
+   "rho": 0.5,
+   "D": 3.0,
+   "aufgeben": "bis_beginn",
+   "erholt": 5,
+   "anteil": 0.00881204571569941
+  },
+  {
+   "service": "exp",
+   "c": 3,
+   "rho": 0.5,
+   "D": 10.0,
+   "aufgeben": "nichts",
+   "erholt": 0,
+   "anteil": 0.9502641808461074
+  },
+  {
+   "service": "exp",
+   "c": 3,
+   "rho": 0.5,
+   "D": 10.0,
+   "aufgeben": "wartende",
+   "erholt": 5,
+   "anteil": 0.22069140805976342
+  },
+  {
+   "service": "exp",
+   "c": 3,
+   "rho": 0.5,
+   "D": 10.0,
+   "aufgeben": "alles",
+   "erholt": 5,
+   "anteil": 0.028836661341088764
+  },
+  {
+   "service": "exp",
+   "c": 3,
+   "rho": 0.5,
+   "D": 10.0,
+   "aufgeben": "bis_beginn",
+   "erholt": 5,
+   "anteil": 0.027024497485482656
+  },
+  {
+   "service": "exp",
+   "c": 3,
+   "rho": 0.5,
+   "D": 30.0,
+   "aufgeben": "nichts",
+   "erholt": 0,
+   "anteil": 0.9106643072891931
+  },
+  {
+   "service": "exp",
+   "c": 3,
+   "rho": 0.5,
+   "D": 30.0,
+   "aufgeben": "wartende",
+   "erholt": 5,
+   "anteil": 0.23936320073367034
+  },
+  {
+   "service": "exp",
+   "c": 3,
+   "rho": 0.5,
+   "D": 30.0,
+   "aufgeben": "alles",
+   "erholt": 5,
+   "anteil": 0.025879958789751058
+  },
+  {
+   "service": "exp",
+   "c": 3,
+   "rho": 0.5,
+   "D": 30.0,
+   "aufgeben": "bis_beginn",
+   "erholt": 5,
+   "anteil": 0.023811132105274302
+  },
+  {
+   "service": "exp",
+   "c": 3,
+   "rho": 0.7,
+   "D": 3.0,
+   "aufgeben": "nichts",
+   "erholt": 0,
+   "anteil": 0.9953995993721076
+  },
+  {
+   "service": "exp",
+   "c": 3,
+   "rho": 0.7,
+   "D": 3.0,
+   "aufgeben": "wartende",
+   "erholt": 1,
+   "anteil": 0.6400612074543746
+  },
+  {
+   "service": "exp",
+   "c": 3,
+   "rho": 0.7,
+   "D": 3.0,
+   "aufgeben": "alles",
+   "erholt": 5,
+   "anteil": 0.023686865016125082
+  },
+  {
+   "service": "exp",
+   "c": 3,
+   "rho": 0.7,
+   "D": 3.0,
+   "aufgeben": "bis_beginn",
+   "erholt": 5,
+   "anteil": 0.02003017489538218
+  },
+  {
+   "service": "exp",
+   "c": 3,
+   "rho": 0.7,
+   "D": 10.0,
+   "aufgeben": "nichts",
+   "erholt": 0,
+   "anteil": 0.9642275580236614
+  },
+  {
+   "service": "exp",
+   "c": 3,
+   "rho": 0.7,
+   "D": 10.0,
+   "aufgeben": "wartende",
+   "erholt": 0,
+   "anteil": 0.7236899786146747
+  },
+  {
+   "service": "exp",
+   "c": 3,
+   "rho": 0.7,
+   "D": 10.0,
+   "aufgeben": "alles",
+   "erholt": 5,
+   "anteil": 0.028646332787936324
+  },
+  {
+   "service": "exp",
+   "c": 3,
+   "rho": 0.7,
+   "D": 10.0,
+   "aufgeben": "bis_beginn",
+   "erholt": 5,
+   "anteil": 0.02465393215063182
+  },
+  {
+   "service": "exp",
+   "c": 3,
+   "rho": 0.7,
+   "D": 30.0,
+   "aufgeben": "nichts",
+   "erholt": 0,
+   "anteil": 0.9366798697060092
+  },
+  {
+   "service": "exp",
+   "c": 3,
+   "rho": 0.7,
+   "D": 30.0,
+   "aufgeben": "wartende",
+   "erholt": 0,
+   "anteil": 0.7066673632814049
+  },
+  {
+   "service": "exp",
+   "c": 3,
+   "rho": 0.7,
+   "D": 30.0,
+   "aufgeben": "alles",
+   "erholt": 5,
+   "anteil": 0.02476925213689385
+  },
+  {
+   "service": "exp",
+   "c": 3,
+   "rho": 0.7,
+   "D": 30.0,
+   "aufgeben": "bis_beginn",
+   "erholt": 5,
+   "anteil": 0.024667511476688005
+  },
+  {
+   "service": "exp",
+   "c": 3,
+   "rho": 0.9,
+   "D": 3.0,
+   "aufgeben": "nichts",
+   "erholt": 0,
+   "anteil": 0.9997645673925838
+  },
+  {
+   "service": "exp",
+   "c": 3,
+   "rho": 0.9,
+   "D": 3.0,
+   "aufgeben": "wartende",
+   "erholt": 0,
+   "anteil": 0.8623203943680791
+  },
+  {
+   "service": "exp",
+   "c": 3,
+   "rho": 0.9,
+   "D": 3.0,
+   "aufgeben": "alles",
+   "erholt": 5,
+   "anteil": 0.03025163916755772
+  },
+  {
+   "service": "exp",
+   "c": 3,
+   "rho": 0.9,
+   "D": 3.0,
+   "aufgeben": "bis_beginn",
+   "erholt": 5,
+   "anteil": 0.027281256272357647
+  },
+  {
+   "service": "exp",
+   "c": 3,
+   "rho": 0.9,
+   "D": 10.0,
+   "aufgeben": "nichts",
+   "erholt": 0,
+   "anteil": 0.9825282016912069
+  },
+  {
+   "service": "exp",
+   "c": 3,
+   "rho": 0.9,
+   "D": 10.0,
+   "aufgeben": "wartende",
+   "erholt": 0,
+   "anteil": 0.8496938398450492
+  },
+  {
+   "service": "exp",
+   "c": 3,
+   "rho": 0.9,
+   "D": 10.0,
+   "aufgeben": "alles",
+   "erholt": 5,
+   "anteil": 0.02539531052529103
+  },
+  {
+   "service": "exp",
+   "c": 3,
+   "rho": 0.9,
+   "D": 10.0,
+   "aufgeben": "bis_beginn",
+   "erholt": 5,
+   "anteil": 0.03164481595695732
+  },
+  {
+   "service": "exp",
+   "c": 3,
+   "rho": 0.9,
+   "D": 30.0,
+   "aufgeben": "nichts",
+   "erholt": 0,
+   "anteil": 0.9491277299970102
+  },
+  {
+   "service": "exp",
+   "c": 3,
+   "rho": 0.9,
+   "D": 30.0,
+   "aufgeben": "wartende",
+   "erholt": 0,
+   "anteil": 0.8179418072973856
+  },
+  {
+   "service": "exp",
+   "c": 3,
+   "rho": 0.9,
+   "D": 30.0,
+   "aufgeben": "alles",
+   "erholt": 5,
+   "anteil": 0.029255396146187506
+  },
+  {
+   "service": "exp",
+   "c": 3,
+   "rho": 0.9,
+   "D": 30.0,
+   "aufgeben": "bis_beginn",
+   "erholt": 5,
+   "anteil": 0.028562024578641175
+  },
+  {
+   "service": "exp",
+   "c": 10,
+   "rho": 0.5,
+   "D": 3.0,
+   "aufgeben": "nichts",
+   "erholt": 0,
+   "anteil": 0.9813010197763979
+  },
+  {
+   "service": "exp",
+   "c": 10,
+   "rho": 0.5,
+   "D": 3.0,
+   "aufgeben": "wartende",
+   "erholt": 4,
+   "anteil": 0.44933323459384367
+  },
+  {
+   "service": "exp",
+   "c": 10,
+   "rho": 0.5,
+   "D": 3.0,
+   "aufgeben": "alles",
+   "erholt": 5,
+   "anteil": 0.007717312418197911
+  },
+  {
+   "service": "exp",
+   "c": 10,
+   "rho": 0.5,
+   "D": 3.0,
+   "aufgeben": "bis_beginn",
+   "erholt": 5,
+   "anteil": 0.006073884261718916
+  },
+  {
+   "service": "exp",
+   "c": 10,
+   "rho": 0.5,
+   "D": 10.0,
+   "aufgeben": "nichts",
+   "erholt": 0,
+   "anteil": 0.9253530400044179
+  },
+  {
+   "service": "exp",
+   "c": 10,
+   "rho": 0.5,
+   "D": 10.0,
+   "aufgeben": "wartende",
+   "erholt": 0,
+   "anteil": 0.748274668892474
+  },
+  {
+   "service": "exp",
+   "c": 10,
+   "rho": 0.5,
+   "D": 10.0,
+   "aufgeben": "alles",
+   "erholt": 5,
+   "anteil": 0.016345386129079462
+  },
+  {
+   "service": "exp",
+   "c": 10,
+   "rho": 0.5,
+   "D": 10.0,
+   "aufgeben": "bis_beginn",
+   "erholt": 5,
+   "anteil": 0.014148608864704693
+  },
+  {
+   "service": "exp",
+   "c": 10,
+   "rho": 0.5,
+   "D": 30.0,
+   "aufgeben": "nichts",
+   "erholt": 0,
+   "anteil": 0.9010951501401593
+  },
+  {
+   "service": "exp",
+   "c": 10,
+   "rho": 0.5,
+   "D": 30.0,
+   "aufgeben": "wartende",
+   "erholt": 2,
+   "anteil": 0.640334777931345
+  },
+  {
+   "service": "exp",
+   "c": 10,
+   "rho": 0.5,
+   "D": 30.0,
+   "aufgeben": "alles",
+   "erholt": 5,
+   "anteil": 0.01853452072550974
+  },
+  {
+   "service": "exp",
+   "c": 10,
+   "rho": 0.5,
+   "D": 30.0,
+   "aufgeben": "bis_beginn",
+   "erholt": 5,
+   "anteil": 0.0189965968808719
+  },
+  {
+   "service": "exp",
+   "c": 10,
+   "rho": 0.7,
+   "D": 3.0,
+   "aufgeben": "nichts",
+   "erholt": 0,
+   "anteil": 0.9909055621876656
+  },
+  {
+   "service": "exp",
+   "c": 10,
+   "rho": 0.7,
+   "D": 3.0,
+   "aufgeben": "wartende",
+   "erholt": 0,
+   "anteil": 0.9163816531077178
+  },
+  {
+   "service": "exp",
+   "c": 10,
+   "rho": 0.7,
+   "D": 3.0,
+   "aufgeben": "alles",
+   "erholt": 5,
+   "anteil": 0.007641330323871168
+  },
+  {
+   "service": "exp",
+   "c": 10,
+   "rho": 0.7,
+   "D": 3.0,
+   "aufgeben": "bis_beginn",
+   "erholt": 5,
+   "anteil": 0.005280998987108107
+  },
+  {
+   "service": "exp",
+   "c": 10,
+   "rho": 0.7,
+   "D": 10.0,
+   "aufgeben": "nichts",
+   "erholt": 0,
+   "anteil": 0.9482237502882784
+  },
+  {
+   "service": "exp",
+   "c": 10,
+   "rho": 0.7,
+   "D": 10.0,
+   "aufgeben": "wartende",
+   "erholt": 0,
+   "anteil": 0.8760616150406566
+  },
+  {
+   "service": "exp",
+   "c": 10,
+   "rho": 0.7,
+   "D": 10.0,
+   "aufgeben": "alles",
+   "erholt": 5,
+   "anteil": 0.018806794651759304
+  },
+  {
+   "service": "exp",
+   "c": 10,
+   "rho": 0.7,
+   "D": 10.0,
+   "aufgeben": "bis_beginn",
+   "erholt": 5,
+   "anteil": 0.01684202430136246
+  },
+  {
+   "service": "exp",
+   "c": 10,
+   "rho": 0.7,
+   "D": 30.0,
+   "aufgeben": "nichts",
+   "erholt": 0,
+   "anteil": 0.9235355312191039
+  },
+  {
+   "service": "exp",
+   "c": 10,
+   "rho": 0.7,
+   "D": 30.0,
+   "aufgeben": "wartende",
+   "erholt": 0,
+   "anteil": 0.8535243262191331
+  },
+  {
+   "service": "exp",
+   "c": 10,
+   "rho": 0.7,
+   "D": 30.0,
+   "aufgeben": "alles",
+   "erholt": 5,
+   "anteil": 0.019556207167772528
+  },
+  {
+   "service": "exp",
+   "c": 10,
+   "rho": 0.7,
+   "D": 30.0,
+   "aufgeben": "bis_beginn",
+   "erholt": 5,
+   "anteil": 0.01937614742987056
+  },
+  {
+   "service": "exp",
+   "c": 10,
+   "rho": 0.9,
+   "D": 3.0,
+   "aufgeben": "nichts",
+   "erholt": 0,
+   "anteil": 1.0
+  },
+  {
+   "service": "exp",
+   "c": 10,
+   "rho": 0.9,
+   "D": 3.0,
+   "aufgeben": "wartende",
+   "erholt": 0,
+   "anteil": 0.9595485003992481
+  },
+  {
+   "service": "exp",
+   "c": 10,
+   "rho": 0.9,
+   "D": 3.0,
+   "aufgeben": "alles",
+   "erholt": 5,
+   "anteil": 0.012329197044666878
+  },
+  {
+   "service": "exp",
+   "c": 10,
+   "rho": 0.9,
+   "D": 3.0,
+   "aufgeben": "bis_beginn",
+   "erholt": 5,
+   "anteil": 0.009938308342651133
+  },
+  {
+   "service": "exp",
+   "c": 10,
+   "rho": 0.9,
+   "D": 10.0,
+   "aufgeben": "nichts",
+   "erholt": 0,
+   "anteil": 0.9609452513575937
+  },
+  {
+   "service": "exp",
+   "c": 10,
+   "rho": 0.9,
+   "D": 10.0,
+   "aufgeben": "wartende",
+   "erholt": 0,
+   "anteil": 0.9222851678345876
+  },
+  {
+   "service": "exp",
+   "c": 10,
+   "rho": 0.9,
+   "D": 10.0,
+   "aufgeben": "alles",
+   "erholt": 5,
+   "anteil": 0.02160983302528146
+  },
+  {
+   "service": "exp",
+   "c": 10,
+   "rho": 0.9,
+   "D": 10.0,
+   "aufgeben": "bis_beginn",
+   "erholt": 5,
+   "anteil": 0.02092179375845532
+  },
+  {
+   "service": "exp",
+   "c": 10,
+   "rho": 0.9,
+   "D": 30.0,
+   "aufgeben": "nichts",
+   "erholt": 0,
+   "anteil": 0.9383075847917786
+  },
+  {
+   "service": "exp",
+   "c": 10,
+   "rho": 0.9,
+   "D": 30.0,
+   "aufgeben": "wartende",
+   "erholt": 0,
+   "anteil": 0.8973437981383363
+  },
+  {
+   "service": "exp",
+   "c": 10,
+   "rho": 0.9,
+   "D": 30.0,
+   "aufgeben": "alles",
+   "erholt": 5,
+   "anteil": 0.025755599078940688
+  },
+  {
+   "service": "exp",
+   "c": 10,
+   "rho": 0.9,
+   "D": 30.0,
+   "aufgeben": "bis_beginn",
+   "erholt": 5,
+   "anteil": 0.023423074724651403
+  },
+  {
+   "service": "exp",
+   "c": 50,
+   "rho": 0.5,
+   "D": 3.0,
+   "aufgeben": "nichts",
+   "erholt": 0,
+   "anteil": 0.9796391178931716
+  },
+  {
+   "service": "exp",
+   "c": 50,
+   "rho": 0.5,
+   "D": 3.0,
+   "aufgeben": "wartende",
+   "erholt": 0,
+   "anteil": 0.9399120244629391
+  },
+  {
+   "service": "exp",
+   "c": 50,
+   "rho": 0.5,
+   "D": 3.0,
+   "aufgeben": "alles",
+   "erholt": 5,
+   "anteil": 0.007169425536369327
+  },
+  {
+   "service": "exp",
+   "c": 50,
+   "rho": 0.5,
+   "D": 3.0,
+   "aufgeben": "bis_beginn",
+   "erholt": 5,
+   "anteil": 0.004377444382491497
+  },
+  {
+   "service": "exp",
+   "c": 50,
+   "rho": 0.5,
+   "D": 10.0,
+   "aufgeben": "nichts",
+   "erholt": 0,
+   "anteil": 0.9275304236654301
+  },
+  {
+   "service": "exp",
+   "c": 50,
+   "rho": 0.5,
+   "D": 10.0,
+   "aufgeben": "wartende",
+   "erholt": 0,
+   "anteil": 0.894654181926243
+  },
+  {
+   "service": "exp",
+   "c": 50,
+   "rho": 0.5,
+   "D": 10.0,
+   "aufgeben": "alles",
+   "erholt": 5,
+   "anteil": 0.015369779251403343
+  },
+  {
+   "service": "exp",
+   "c": 50,
+   "rho": 0.5,
+   "D": 10.0,
+   "aufgeben": "bis_beginn",
+   "erholt": 5,
+   "anteil": 0.012757560736537093
+  },
+  {
+   "service": "exp",
+   "c": 50,
+   "rho": 0.5,
+   "D": 30.0,
+   "aufgeben": "nichts",
+   "erholt": 0,
+   "anteil": 0.900545910736956
+  },
+  {
+   "service": "exp",
+   "c": 50,
+   "rho": 0.5,
+   "D": 30.0,
+   "aufgeben": "wartende",
+   "erholt": 0,
+   "anteil": 0.8706185376001214
+  },
+  {
+   "service": "exp",
+   "c": 50,
+   "rho": 0.5,
+   "D": 30.0,
+   "aufgeben": "alles",
+   "erholt": 5,
+   "anteil": 0.016725961251866324
+  },
+  {
+   "service": "exp",
+   "c": 50,
+   "rho": 0.5,
+   "D": 30.0,
+   "aufgeben": "bis_beginn",
+   "erholt": 5,
+   "anteil": 0.01531316760841533
+  },
+  {
+   "service": "exp",
+   "c": 50,
+   "rho": 0.7,
+   "D": 3.0,
+   "aufgeben": "nichts",
+   "erholt": 0,
+   "anteil": 0.9868825964658786
+  },
+  {
+   "service": "exp",
+   "c": 50,
+   "rho": 0.7,
+   "D": 3.0,
+   "aufgeben": "wartende",
+   "erholt": 0,
+   "anteil": 0.9719907865400579
+  },
+  {
+   "service": "exp",
+   "c": 50,
+   "rho": 0.7,
+   "D": 3.0,
+   "aufgeben": "alles",
+   "erholt": 5,
+   "anteil": 0.006859951897723625
+  },
+  {
+   "service": "exp",
+   "c": 50,
+   "rho": 0.7,
+   "D": 3.0,
+   "aufgeben": "bis_beginn",
+   "erholt": 5,
+   "anteil": 0.004724388612744059
+  },
+  {
+   "service": "exp",
+   "c": 50,
+   "rho": 0.7,
+   "D": 10.0,
+   "aufgeben": "nichts",
+   "erholt": 0,
+   "anteil": 0.9461974163251792
+  },
+  {
+   "service": "exp",
+   "c": 50,
+   "rho": 0.7,
+   "D": 10.0,
+   "aufgeben": "wartende",
+   "erholt": 0,
+   "anteil": 0.9321101437313484
+  },
+  {
+   "service": "exp",
+   "c": 50,
+   "rho": 0.7,
+   "D": 10.0,
+   "aufgeben": "alles",
+   "erholt": 5,
+   "anteil": 0.014122405689288558
+  },
+  {
+   "service": "exp",
+   "c": 50,
+   "rho": 0.7,
+   "D": 10.0,
+   "aufgeben": "bis_beginn",
+   "erholt": 5,
+   "anteil": 0.012515666827595914
+  },
+  {
+   "service": "exp",
+   "c": 50,
+   "rho": 0.7,
+   "D": 30.0,
+   "aufgeben": "nichts",
+   "erholt": 0,
+   "anteil": 0.920098156582555
+  },
+  {
+   "service": "exp",
+   "c": 50,
+   "rho": 0.7,
+   "D": 30.0,
+   "aufgeben": "wartende",
+   "erholt": 0,
+   "anteil": 0.90682569970466
+  },
+  {
+   "service": "exp",
+   "c": 50,
+   "rho": 0.7,
+   "D": 30.0,
+   "aufgeben": "alles",
+   "erholt": 5,
+   "anteil": 0.017045655649308353
+  },
+  {
+   "service": "exp",
+   "c": 50,
+   "rho": 0.7,
+   "D": 30.0,
+   "aufgeben": "bis_beginn",
+   "erholt": 5,
+   "anteil": 0.017708513706145144
+  },
+  {
+   "service": "exp",
+   "c": 50,
+   "rho": 0.9,
+   "D": 3.0,
+   "aufgeben": "nichts",
+   "erholt": 0,
+   "anteil": 0.9982569738546079
+  },
+  {
+   "service": "exp",
+   "c": 50,
+   "rho": 0.9,
+   "D": 3.0,
+   "aufgeben": "wartende",
+   "erholt": 0,
+   "anteil": 0.989941425651535
+  },
+  {
+   "service": "exp",
+   "c": 50,
+   "rho": 0.9,
+   "D": 3.0,
+   "aufgeben": "alles",
+   "erholt": 5,
+   "anteil": 0.006977242469758322
+  },
+  {
+   "service": "exp",
+   "c": 50,
+   "rho": 0.9,
+   "D": 3.0,
+   "aufgeben": "bis_beginn",
+   "erholt": 5,
+   "anteil": 0.005441030555971349
+  },
+  {
+   "service": "exp",
+   "c": 50,
+   "rho": 0.9,
+   "D": 10.0,
+   "aufgeben": "nichts",
+   "erholt": 0,
+   "anteil": 0.9573463681777385
+  },
+  {
+   "service": "exp",
+   "c": 50,
+   "rho": 0.9,
+   "D": 10.0,
+   "aufgeben": "wartende",
+   "erholt": 0,
+   "anteil": 0.9489741318624553
+  },
+  {
+   "service": "exp",
+   "c": 50,
+   "rho": 0.9,
+   "D": 10.0,
+   "aufgeben": "alles",
+   "erholt": 5,
+   "anteil": 0.01688134459056862
+  },
+  {
+   "service": "exp",
+   "c": 50,
+   "rho": 0.9,
+   "D": 10.0,
+   "aufgeben": "bis_beginn",
+   "erholt": 5,
+   "anteil": 0.01445660622621009
+  },
+  {
+   "service": "exp",
+   "c": 50,
+   "rho": 0.9,
+   "D": 30.0,
+   "aufgeben": "nichts",
+   "erholt": 0,
+   "anteil": 0.934360192605362
+  },
+  {
+   "service": "exp",
+   "c": 50,
+   "rho": 0.9,
+   "D": 30.0,
+   "aufgeben": "wartende",
+   "erholt": 0,
+   "anteil": 0.9260380959259258
+  },
+  {
+   "service": "exp",
+   "c": 50,
+   "rho": 0.9,
+   "D": 30.0,
+   "aufgeben": "alles",
+   "erholt": 5,
+   "anteil": 0.020684546339454307
+  },
+  {
+   "service": "exp",
+   "c": 50,
+   "rho": 0.9,
+   "D": 30.0,
+   "aufgeben": "bis_beginn",
+   "erholt": 5,
+   "anteil": 0.020575668026728437
+  },
+  {
+   "service": "fest",
+   "c": 3,
+   "rho": 0.5,
+   "D": 3.0,
+   "aufgeben": "nichts",
+   "erholt": 0,
+   "anteil": 0.983033762872064
+  },
+  {
+   "service": "fest",
+   "c": 3,
+   "rho": 0.5,
+   "D": 3.0,
+   "aufgeben": "wartende",
+   "erholt": 4,
+   "anteil": 0.5007315558400374
+  },
+  {
+   "service": "fest",
+   "c": 3,
+   "rho": 0.5,
+   "D": 3.0,
+   "aufgeben": "alles",
+   "erholt": 5,
+   "anteil": 0.14441489458699144
+  },
+  {
+   "service": "fest",
+   "c": 3,
+   "rho": 0.5,
+   "D": 3.0,
+   "aufgeben": "bis_beginn",
+   "erholt": 5,
+   "anteil": 0.010251759650762627
+  },
+  {
+   "service": "fest",
+   "c": 3,
+   "rho": 0.5,
+   "D": 10.0,
+   "aufgeben": "nichts",
+   "erholt": 0,
+   "anteil": 0.9379792174517672
+  },
+  {
+   "service": "fest",
+   "c": 3,
+   "rho": 0.5,
+   "D": 10.0,
+   "aufgeben": "wartende",
+   "erholt": 1,
+   "anteil": 0.8003436702214216
+  },
+  {
+   "service": "fest",
+   "c": 3,
+   "rho": 0.5,
+   "D": 10.0,
+   "aufgeben": "alles",
+   "erholt": 5,
+   "anteil": 0.21920401623834262
+  },
+  {
+   "service": "fest",
+   "c": 3,
+   "rho": 0.5,
+   "D": 10.0,
+   "aufgeben": "bis_beginn",
+   "erholt": 5,
+   "anteil": 0.02343578004118147
+  },
+  {
+   "service": "fest",
+   "c": 3,
+   "rho": 0.5,
+   "D": 30.0,
+   "aufgeben": "nichts",
+   "erholt": 0,
+   "anteil": 0.9068789293647045
+  },
+  {
+   "service": "fest",
+   "c": 3,
+   "rho": 0.5,
+   "D": 30.0,
+   "aufgeben": "wartende",
+   "erholt": 4,
+   "anteil": 0.6083293881711865
+  },
+  {
+   "service": "fest",
+   "c": 3,
+   "rho": 0.5,
+   "D": 30.0,
+   "aufgeben": "alles",
+   "erholt": 5,
+   "anteil": 0.2663082811343215
+  },
+  {
+   "service": "fest",
+   "c": 3,
+   "rho": 0.5,
+   "D": 30.0,
+   "aufgeben": "bis_beginn",
+   "erholt": 5,
+   "anteil": 0.020665167788789452
+  },
+  {
+   "service": "fest",
+   "c": 3,
+   "rho": 0.7,
+   "D": 3.0,
+   "aufgeben": "nichts",
+   "erholt": 0,
+   "anteil": 0.9933260812737981
+  },
+  {
+   "service": "fest",
+   "c": 3,
+   "rho": 0.7,
+   "D": 3.0,
+   "aufgeben": "wartende",
+   "erholt": 0,
+   "anteil": 0.9915583337474854
+  },
+  {
+   "service": "fest",
+   "c": 3,
+   "rho": 0.7,
+   "D": 3.0,
+   "aufgeben": "alles",
+   "erholt": 0,
+   "anteil": 0.7129705551153416
+  },
+  {
+   "service": "fest",
+   "c": 3,
+   "rho": 0.7,
+   "D": 3.0,
+   "aufgeben": "bis_beginn",
+   "erholt": 5,
+   "anteil": 0.014478909672666273
+  },
+  {
+   "service": "fest",
+   "c": 3,
+   "rho": 0.7,
+   "D": 10.0,
+   "aufgeben": "nichts",
+   "erholt": 0,
+   "anteil": 0.9549754283779114
+  },
+  {
+   "service": "fest",
+   "c": 3,
+   "rho": 0.7,
+   "D": 10.0,
+   "aufgeben": "wartende",
+   "erholt": 0,
+   "anteil": 0.954711047305709
+  },
+  {
+   "service": "fest",
+   "c": 3,
+   "rho": 0.7,
+   "D": 10.0,
+   "aufgeben": "alles",
+   "erholt": 0,
+   "anteil": 0.8892787817293406
+  },
+  {
+   "service": "fest",
+   "c": 3,
+   "rho": 0.7,
+   "D": 10.0,
+   "aufgeben": "bis_beginn",
+   "erholt": 5,
+   "anteil": 0.020169774629493972
+  },
+  {
+   "service": "fest",
+   "c": 3,
+   "rho": 0.7,
+   "D": 30.0,
+   "aufgeben": "nichts",
+   "erholt": 0,
+   "anteil": 0.9286759493759135
+  },
+  {
+   "service": "fest",
+   "c": 3,
+   "rho": 0.7,
+   "D": 30.0,
+   "aufgeben": "wartende",
+   "erholt": 0,
+   "anteil": 0.9255859589509191
+  },
+  {
+   "service": "fest",
+   "c": 3,
+   "rho": 0.7,
+   "D": 30.0,
+   "aufgeben": "alles",
+   "erholt": 1,
+   "anteil": 0.7871449501213262
+  },
+  {
+   "service": "fest",
+   "c": 3,
+   "rho": 0.7,
+   "D": 30.0,
+   "aufgeben": "bis_beginn",
+   "erholt": 5,
+   "anteil": 0.021511217006101042
+  },
+  {
+   "service": "fest",
+   "c": 3,
+   "rho": 0.9,
+   "D": 3.0,
+   "aufgeben": "nichts",
+   "erholt": 0,
+   "anteil": 0.9978811065332549
+  },
+  {
+   "service": "fest",
+   "c": 3,
+   "rho": 0.9,
+   "D": 3.0,
+   "aufgeben": "wartende",
+   "erholt": 0,
+   "anteil": 0.9976423248542442
+  },
+  {
+   "service": "fest",
+   "c": 3,
+   "rho": 0.9,
+   "D": 3.0,
+   "aufgeben": "alles",
+   "erholt": 0,
+   "anteil": 0.9921234571946329
+  },
+  {
+   "service": "fest",
+   "c": 3,
+   "rho": 0.9,
+   "D": 3.0,
+   "aufgeben": "bis_beginn",
+   "erholt": 5,
+   "anteil": 0.017019569107481175
+  },
+  {
+   "service": "fest",
+   "c": 3,
+   "rho": 0.9,
+   "D": 10.0,
+   "aufgeben": "nichts",
+   "erholt": 0,
+   "anteil": 0.9735964494915791
+  },
+  {
+   "service": "fest",
+   "c": 3,
+   "rho": 0.9,
+   "D": 10.0,
+   "aufgeben": "wartende",
+   "erholt": 0,
+   "anteil": 0.9732808261354506
+  },
+  {
+   "service": "fest",
+   "c": 3,
+   "rho": 0.9,
+   "D": 10.0,
+   "aufgeben": "alles",
+   "erholt": 0,
+   "anteil": 0.9591086726401539
+  },
+  {
+   "service": "fest",
+   "c": 3,
+   "rho": 0.9,
+   "D": 10.0,
+   "aufgeben": "bis_beginn",
+   "erholt": 5,
+   "anteil": 0.021253225555372957
+  },
+  {
+   "service": "fest",
+   "c": 3,
+   "rho": 0.9,
+   "D": 30.0,
+   "aufgeben": "nichts",
+   "erholt": 0,
+   "anteil": 0.9444399991129652
+  },
+  {
+   "service": "fest",
+   "c": 3,
+   "rho": 0.9,
+   "D": 30.0,
+   "aufgeben": "wartende",
+   "erholt": 0,
+   "anteil": 0.9411960882425351
+  },
+  {
+   "service": "fest",
+   "c": 3,
+   "rho": 0.9,
+   "D": 30.0,
+   "aufgeben": "alles",
+   "erholt": 0,
+   "anteil": 0.925929307822187
+  },
+  {
+   "service": "fest",
+   "c": 3,
+   "rho": 0.9,
+   "D": 30.0,
+   "aufgeben": "bis_beginn",
+   "erholt": 5,
+   "anteil": 0.02796927915329229
+  },
+  {
+   "service": "fest",
+   "c": 10,
+   "rho": 0.5,
+   "D": 3.0,
+   "aufgeben": "nichts",
+   "erholt": 0,
+   "anteil": 0.9833473312959458
+  },
+  {
+   "service": "fest",
+   "c": 10,
+   "rho": 0.5,
+   "D": 3.0,
+   "aufgeben": "wartende",
+   "erholt": 0,
+   "anteil": 0.9833473312959458
+  },
+  {
+   "service": "fest",
+   "c": 10,
+   "rho": 0.5,
+   "D": 3.0,
+   "aufgeben": "alles",
+   "erholt": 4,
+   "anteil": 0.43679969981504385
+  },
+  {
+   "service": "fest",
+   "c": 10,
+   "rho": 0.5,
+   "D": 3.0,
+   "aufgeben": "bis_beginn",
+   "erholt": 5,
+   "anteil": 0.00801067281741442
+  },
+  {
+   "service": "fest",
+   "c": 10,
+   "rho": 0.5,
+   "D": 10.0,
+   "aufgeben": "nichts",
+   "erholt": 0,
+   "anteil": 0.9343900406143032
+  },
+  {
+   "service": "fest",
+   "c": 10,
+   "rho": 0.5,
+   "D": 10.0,
+   "aufgeben": "wartende",
+   "erholt": 0,
+   "anteil": 0.9343900406143032
+  },
+  {
+   "service": "fest",
+   "c": 10,
+   "rho": 0.5,
+   "D": 10.0,
+   "aufgeben": "alles",
+   "erholt": 3,
+   "anteil": 0.6224347066223065
+  },
+  {
+   "service": "fest",
+   "c": 10,
+   "rho": 0.5,
+   "D": 10.0,
+   "aufgeben": "bis_beginn",
+   "erholt": 5,
+   "anteil": 0.014931860534614125
+  },
+  {
+   "service": "fest",
+   "c": 10,
+   "rho": 0.5,
+   "D": 30.0,
+   "aufgeben": "nichts",
+   "erholt": 0,
+   "anteil": 0.899990097315313
+  },
+  {
+   "service": "fest",
+   "c": 10,
+   "rho": 0.5,
+   "D": 30.0,
+   "aufgeben": "wartende",
+   "erholt": 0,
+   "anteil": 0.899990097315313
+  },
+  {
+   "service": "fest",
+   "c": 10,
+   "rho": 0.5,
+   "D": 30.0,
+   "aufgeben": "alles",
+   "erholt": 5,
+   "anteil": 0.6008154626404563
+  },
+  {
+   "service": "fest",
+   "c": 10,
+   "rho": 0.5,
+   "D": 30.0,
+   "aufgeben": "bis_beginn",
+   "erholt": 5,
+   "anteil": 0.018455359374090083
+  },
+  {
+   "service": "fest",
+   "c": 10,
+   "rho": 0.7,
+   "D": 3.0,
+   "aufgeben": "nichts",
+   "erholt": 0,
+   "anteil": 0.9885835248144884
+  },
+  {
+   "service": "fest",
+   "c": 10,
+   "rho": 0.7,
+   "D": 3.0,
+   "aufgeben": "wartende",
+   "erholt": 0,
+   "anteil": 0.9885835248144884
+  },
+  {
+   "service": "fest",
+   "c": 10,
+   "rho": 0.7,
+   "D": 3.0,
+   "aufgeben": "alles",
+   "erholt": 0,
+   "anteil": 0.988406576910268
+  },
+  {
+   "service": "fest",
+   "c": 10,
+   "rho": 0.7,
+   "D": 3.0,
+   "aufgeben": "bis_beginn",
+   "erholt": 5,
+   "anteil": 0.006577681381521929
+  },
+  {
+   "service": "fest",
+   "c": 10,
+   "rho": 0.7,
+   "D": 10.0,
+   "aufgeben": "nichts",
+   "erholt": 0,
+   "anteil": 0.9495902765104679
+  },
+  {
+   "service": "fest",
+   "c": 10,
+   "rho": 0.7,
+   "D": 10.0,
+   "aufgeben": "wartende",
+   "erholt": 0,
+   "anteil": 0.9495902765104679
+  },
+  {
+   "service": "fest",
+   "c": 10,
+   "rho": 0.7,
+   "D": 10.0,
+   "aufgeben": "alles",
+   "erholt": 0,
+   "anteil": 0.9471268181232302
+  },
+  {
+   "service": "fest",
+   "c": 10,
+   "rho": 0.7,
+   "D": 10.0,
+   "aufgeben": "bis_beginn",
+   "erholt": 5,
+   "anteil": 0.017030788933866607
+  },
+  {
+   "service": "fest",
+   "c": 10,
+   "rho": 0.7,
+   "D": 30.0,
+   "aufgeben": "nichts",
+   "erholt": 0,
+   "anteil": 0.9232441126518729
+  },
+  {
+   "service": "fest",
+   "c": 10,
+   "rho": 0.7,
+   "D": 30.0,
+   "aufgeben": "wartende",
+   "erholt": 0,
+   "anteil": 0.9232258727977918
+  },
+  {
+   "service": "fest",
+   "c": 10,
+   "rho": 0.7,
+   "D": 30.0,
+   "aufgeben": "alles",
+   "erholt": 0,
+   "anteil": 0.9206626645724383
+  },
+  {
+   "service": "fest",
+   "c": 10,
+   "rho": 0.7,
+   "D": 30.0,
+   "aufgeben": "bis_beginn",
+   "erholt": 5,
+   "anteil": 0.018688076348896528
+  },
+  {
+   "service": "fest",
+   "c": 10,
+   "rho": 0.9,
+   "D": 3.0,
+   "aufgeben": "nichts",
+   "erholt": 0,
+   "anteil": 0.9930337474838863
+  },
+  {
+   "service": "fest",
+   "c": 10,
+   "rho": 0.9,
+   "D": 3.0,
+   "aufgeben": "wartende",
+   "erholt": 0,
+   "anteil": 0.9930337474838863
+  },
+  {
+   "service": "fest",
+   "c": 10,
+   "rho": 0.9,
+   "D": 3.0,
+   "aufgeben": "alles",
+   "erholt": 0,
+   "anteil": 0.992892523124155
+  },
+  {
+   "service": "fest",
+   "c": 10,
+   "rho": 0.9,
+   "D": 3.0,
+   "aufgeben": "bis_beginn",
+   "erholt": 5,
+   "anteil": 0.009945855069355044
+  },
+  {
+   "service": "fest",
+   "c": 10,
+   "rho": 0.9,
+   "D": 10.0,
+   "aufgeben": "nichts",
+   "erholt": 0,
+   "anteil": 0.9604349957689806
+  },
+  {
+   "service": "fest",
+   "c": 10,
+   "rho": 0.9,
+   "D": 10.0,
+   "aufgeben": "wartende",
+   "erholt": 0,
+   "anteil": 0.9604349957689806
+  },
+  {
+   "service": "fest",
+   "c": 10,
+   "rho": 0.9,
+   "D": 10.0,
+   "aufgeben": "alles",
+   "erholt": 0,
+   "anteil": 0.9596110911631508
+  },
+  {
+   "service": "fest",
+   "c": 10,
+   "rho": 0.9,
+   "D": 10.0,
+   "aufgeben": "bis_beginn",
+   "erholt": 5,
+   "anteil": 0.019162863069523077
+  },
+  {
+   "service": "fest",
+   "c": 10,
+   "rho": 0.9,
+   "D": 30.0,
+   "aufgeben": "nichts",
+   "erholt": 0,
+   "anteil": 0.9396393592071893
+  },
+  {
+   "service": "fest",
+   "c": 10,
+   "rho": 0.9,
+   "D": 30.0,
+   "aufgeben": "wartende",
+   "erholt": 0,
+   "anteil": 0.9396393592071893
+  },
+  {
+   "service": "fest",
+   "c": 10,
+   "rho": 0.9,
+   "D": 30.0,
+   "aufgeben": "alles",
+   "erholt": 0,
+   "anteil": 0.9364042952494722
+  },
+  {
+   "service": "fest",
+   "c": 10,
+   "rho": 0.9,
+   "D": 30.0,
+   "aufgeben": "bis_beginn",
+   "erholt": 5,
+   "anteil": 0.023783503156672887
+  },
+  {
+   "service": "fest",
+   "c": 50,
+   "rho": 0.5,
+   "D": 3.0,
+   "aufgeben": "nichts",
+   "erholt": 0,
+   "anteil": 0.9807222888812653
+  },
+  {
+   "service": "fest",
+   "c": 50,
+   "rho": 0.5,
+   "D": 3.0,
+   "aufgeben": "wartende",
+   "erholt": 0,
+   "anteil": 0.9807222888812653
+  },
+  {
+   "service": "fest",
+   "c": 50,
+   "rho": 0.5,
+   "D": 3.0,
+   "aufgeben": "alles",
+   "erholt": 0,
+   "anteil": 0.9807222888812653
+  },
+  {
+   "service": "fest",
+   "c": 50,
+   "rho": 0.5,
+   "D": 3.0,
+   "aufgeben": "bis_beginn",
+   "erholt": 5,
+   "anteil": 0.006689258570665213
+  },
+  {
+   "service": "fest",
+   "c": 50,
+   "rho": 0.5,
+   "D": 10.0,
+   "aufgeben": "nichts",
+   "erholt": 0,
+   "anteil": 0.9307420336967576
+  },
+  {
+   "service": "fest",
+   "c": 50,
+   "rho": 0.5,
+   "D": 10.0,
+   "aufgeben": "wartende",
+   "erholt": 0,
+   "anteil": 0.9307420336967576
+  },
+  {
+   "service": "fest",
+   "c": 50,
+   "rho": 0.5,
+   "D": 10.0,
+   "aufgeben": "alles",
+   "erholt": 0,
+   "anteil": 0.9307420336967576
+  },
+  {
+   "service": "fest",
+   "c": 50,
+   "rho": 0.5,
+   "D": 10.0,
+   "aufgeben": "bis_beginn",
+   "erholt": 5,
+   "anteil": 0.014548538996987307
+  },
+  {
+   "service": "fest",
+   "c": 50,
+   "rho": 0.5,
+   "D": 30.0,
+   "aufgeben": "nichts",
+   "erholt": 0,
+   "anteil": 0.9012465369690877
+  },
+  {
+   "service": "fest",
+   "c": 50,
+   "rho": 0.5,
+   "D": 30.0,
+   "aufgeben": "wartende",
+   "erholt": 0,
+   "anteil": 0.9012465369690877
+  },
+  {
+   "service": "fest",
+   "c": 50,
+   "rho": 0.5,
+   "D": 30.0,
+   "aufgeben": "alles",
+   "erholt": 0,
+   "anteil": 0.9011868716275648
+  },
+  {
+   "service": "fest",
+   "c": 50,
+   "rho": 0.5,
+   "D": 30.0,
+   "aufgeben": "bis_beginn",
+   "erholt": 5,
+   "anteil": 0.015747636434866492
+  },
+  {
+   "service": "fest",
+   "c": 50,
+   "rho": 0.7,
+   "D": 3.0,
+   "aufgeben": "nichts",
+   "erholt": 0,
+   "anteil": 0.9867959005567956
+  },
+  {
+   "service": "fest",
+   "c": 50,
+   "rho": 0.7,
+   "D": 3.0,
+   "aufgeben": "wartende",
+   "erholt": 0,
+   "anteil": 0.9867959005567956
+  },
+  {
+   "service": "fest",
+   "c": 50,
+   "rho": 0.7,
+   "D": 3.0,
+   "aufgeben": "alles",
+   "erholt": 0,
+   "anteil": 0.9867959005567956
+  },
+  {
+   "service": "fest",
+   "c": 50,
+   "rho": 0.7,
+   "D": 3.0,
+   "aufgeben": "bis_beginn",
+   "erholt": 5,
+   "anteil": 0.006042561437754268
+  },
+  {
+   "service": "fest",
+   "c": 50,
+   "rho": 0.7,
+   "D": 10.0,
+   "aufgeben": "nichts",
+   "erholt": 0,
+   "anteil": 0.9470662563293469
+  },
+  {
+   "service": "fest",
+   "c": 50,
+   "rho": 0.7,
+   "D": 10.0,
+   "aufgeben": "wartende",
+   "erholt": 0,
+   "anteil": 0.9470662563293469
+  },
+  {
+   "service": "fest",
+   "c": 50,
+   "rho": 0.7,
+   "D": 10.0,
+   "aufgeben": "alles",
+   "erholt": 0,
+   "anteil": 0.9470662563293469
+  },
+  {
+   "service": "fest",
+   "c": 50,
+   "rho": 0.7,
+   "D": 10.0,
+   "aufgeben": "bis_beginn",
+   "erholt": 5,
+   "anteil": 0.014057189483029184
+  },
+  {
+   "service": "fest",
+   "c": 50,
+   "rho": 0.7,
+   "D": 30.0,
+   "aufgeben": "nichts",
+   "erholt": 0,
+   "anteil": 0.9218273399893988
+  },
+  {
+   "service": "fest",
+   "c": 50,
+   "rho": 0.7,
+   "D": 30.0,
+   "aufgeben": "wartende",
+   "erholt": 0,
+   "anteil": 0.9218273399893988
+  },
+  {
+   "service": "fest",
+   "c": 50,
+   "rho": 0.7,
+   "D": 30.0,
+   "aufgeben": "alles",
+   "erholt": 0,
+   "anteil": 0.9218093099513555
+  },
+  {
+   "service": "fest",
+   "c": 50,
+   "rho": 0.7,
+   "D": 30.0,
+   "aufgeben": "bis_beginn",
+   "erholt": 5,
+   "anteil": 0.017130127290267964
+  },
+  {
+   "service": "fest",
+   "c": 50,
+   "rho": 0.9,
+   "D": 3.0,
+   "aufgeben": "nichts",
+   "erholt": 0,
+   "anteil": 0.9902746609562458
+  },
+  {
+   "service": "fest",
+   "c": 50,
+   "rho": 0.9,
+   "D": 3.0,
+   "aufgeben": "wartende",
+   "erholt": 0,
+   "anteil": 0.9902746609562458
+  },
+  {
+   "service": "fest",
+   "c": 50,
+   "rho": 0.9,
+   "D": 3.0,
+   "aufgeben": "alles",
+   "erholt": 0,
+   "anteil": 0.9902606607462427
+  },
+  {
+   "service": "fest",
+   "c": 50,
+   "rho": 0.9,
+   "D": 3.0,
+   "aufgeben": "bis_beginn",
+   "erholt": 5,
+   "anteil": 0.005533621290058581
+  },
+  {
+   "service": "fest",
+   "c": 50,
+   "rho": 0.9,
+   "D": 10.0,
+   "aufgeben": "nichts",
+   "erholt": 0,
+   "anteil": 0.9567140241339331
+  },
+  {
+   "service": "fest",
+   "c": 50,
+   "rho": 0.9,
+   "D": 10.0,
+   "aufgeben": "wartende",
+   "erholt": 0,
+   "anteil": 0.9567140241339331
+  },
+  {
+   "service": "fest",
+   "c": 50,
+   "rho": 0.9,
+   "D": 10.0,
+   "aufgeben": "alles",
+   "erholt": 0,
+   "anteil": 0.956701280004198
+  },
+  {
+   "service": "fest",
+   "c": 50,
+   "rho": 0.9,
+   "D": 10.0,
+   "aufgeben": "bis_beginn",
+   "erholt": 5,
+   "anteil": 0.015403875345910135
+  },
+  {
+   "service": "fest",
+   "c": 50,
+   "rho": 0.9,
+   "D": 30.0,
+   "aufgeben": "nichts",
+   "erholt": 0,
+   "anteil": 0.93518320084918
+  },
+  {
+   "service": "fest",
+   "c": 50,
+   "rho": 0.9,
+   "D": 30.0,
+   "aufgeben": "wartende",
+   "erholt": 0,
+   "anteil": 0.93518320084918
+  },
+  {
+   "service": "fest",
+   "c": 50,
+   "rho": 0.9,
+   "D": 30.0,
+   "aufgeben": "alles",
+   "erholt": 0,
+   "anteil": 0.9351714551437036
+  },
+  {
+   "service": "fest",
+   "c": 50,
+   "rho": 0.9,
+   "D": 30.0,
+   "aufgeben": "bis_beginn",
+   "erholt": 5,
+   "anteil": 0.021315290080369552
+  },
+  {
+   "service": "hyper",
+   "c": 3,
+   "rho": 0.5,
+   "D": 3.0,
+   "aufgeben": "nichts",
+   "erholt": 0,
+   "anteil": 0.998960498960499
+  },
+  {
+   "service": "hyper",
+   "c": 3,
+   "rho": 0.5,
+   "D": 3.0,
+   "aufgeben": "wartende",
+   "erholt": 5,
+   "anteil": 0.13337483037772951
+  },
+  {
+   "service": "hyper",
+   "c": 3,
+   "rho": 0.5,
+   "D": 3.0,
+   "aufgeben": "alles",
+   "erholt": 5,
+   "anteil": 0.0
+  },
+  {
+   "service": "hyper",
+   "c": 3,
+   "rho": 0.5,
+   "D": 3.0,
+   "aufgeben": "bis_beginn",
+   "erholt": 5,
+   "anteil": 0.011448442510379964
+  },
+  {
+   "service": "hyper",
+   "c": 3,
+   "rho": 0.5,
+   "D": 10.0,
+   "aufgeben": "nichts",
+   "erholt": 0,
+   "anteil": 0.9310311540839592
+  },
+  {
+   "service": "hyper",
+   "c": 3,
+   "rho": 0.5,
+   "D": 10.0,
+   "aufgeben": "wartende",
+   "erholt": 5,
+   "anteil": 0.15695639467397765
+  },
+  {
+   "service": "hyper",
+   "c": 3,
+   "rho": 0.5,
+   "D": 10.0,
+   "aufgeben": "alles",
+   "erholt": 5,
+   "anteil": 0.0035526294594862826
+  },
+  {
+   "service": "hyper",
+   "c": 3,
+   "rho": 0.5,
+   "D": 10.0,
+   "aufgeben": "bis_beginn",
+   "erholt": 5,
+   "anteil": 0.04198658251165083
+  },
+  {
+   "service": "hyper",
+   "c": 3,
+   "rho": 0.5,
+   "D": 30.0,
+   "aufgeben": "nichts",
+   "erholt": 0,
+   "anteil": 0.9224307719994599
+  },
+  {
+   "service": "hyper",
+   "c": 3,
+   "rho": 0.5,
+   "D": 30.0,
+   "aufgeben": "wartende",
+   "erholt": 5,
+   "anteil": 0.20769557819839762
+  },
+  {
+   "service": "hyper",
+   "c": 3,
+   "rho": 0.5,
+   "D": 30.0,
+   "aufgeben": "alles",
+   "erholt": 5,
+   "anteil": 0.001153371259870485
+  },
+  {
+   "service": "hyper",
+   "c": 3,
+   "rho": 0.5,
+   "D": 30.0,
+   "aufgeben": "bis_beginn",
+   "erholt": 5,
+   "anteil": 0.027687211405473124
+  },
+  {
+   "service": "hyper",
+   "c": 3,
+   "rho": 0.7,
+   "D": 3.0,
+   "aufgeben": "nichts",
+   "erholt": 0,
+   "anteil": 1.0
+  },
+  {
+   "service": "hyper",
+   "c": 3,
+   "rho": 0.7,
+   "D": 3.0,
+   "aufgeben": "wartende",
+   "erholt": 2,
+   "anteil": 0.36625764311400494
+  },
+  {
+   "service": "hyper",
+   "c": 3,
+   "rho": 0.7,
+   "D": 3.0,
+   "aufgeben": "alles",
+   "erholt": 5,
+   "anteil": 0.0005847953216374269
+  },
+  {
+   "service": "hyper",
+   "c": 3,
+   "rho": 0.7,
+   "D": 3.0,
+   "aufgeben": "bis_beginn",
+   "erholt": 5,
+   "anteil": 0.031000763041321357
+  },
+  {
+   "service": "hyper",
+   "c": 3,
+   "rho": 0.7,
+   "D": 10.0,
+   "aufgeben": "nichts",
+   "erholt": 0,
+   "anteil": 0.9591913886758416
+  },
+  {
+   "service": "hyper",
+   "c": 3,
+   "rho": 0.7,
+   "D": 10.0,
+   "aufgeben": "wartende",
+   "erholt": 3,
+   "anteil": 0.365753948021081
+  },
+  {
+   "service": "hyper",
+   "c": 3,
+   "rho": 0.7,
+   "D": 10.0,
+   "aufgeben": "alles",
+   "erholt": 5,
+   "anteil": 0.0011842105263157896
+  },
+  {
+   "service": "hyper",
+   "c": 3,
+   "rho": 0.7,
+   "D": 10.0,
+   "aufgeben": "bis_beginn",
+   "erholt": 5,
+   "anteil": 0.04100418961202203
+  },
+  {
+   "service": "hyper",
+   "c": 3,
+   "rho": 0.7,
+   "D": 30.0,
+   "aufgeben": "nichts",
+   "erholt": 0,
+   "anteil": 0.9472601612164336
+  },
+  {
+   "service": "hyper",
+   "c": 3,
+   "rho": 0.7,
+   "D": 30.0,
+   "aufgeben": "wartende",
+   "erholt": 5,
+   "anteil": 0.3250604472015189
+  },
+  {
+   "service": "hyper",
+   "c": 3,
+   "rho": 0.7,
+   "D": 30.0,
+   "aufgeben": "alles",
+   "erholt": 5,
+   "anteil": 0.0004801789069881499
+  },
+  {
+   "service": "hyper",
+   "c": 3,
+   "rho": 0.7,
+   "D": 30.0,
+   "aufgeben": "bis_beginn",
+   "erholt": 5,
+   "anteil": 0.03095172105356611
+  },
+  {
+   "service": "hyper",
+   "c": 3,
+   "rho": 0.9,
+   "D": 3.0,
+   "aufgeben": "nichts",
+   "erholt": 0,
+   "anteil": 1.0
+  },
+  {
+   "service": "hyper",
+   "c": 3,
+   "rho": 0.9,
+   "D": 3.0,
+   "aufgeben": "wartende",
+   "erholt": 0,
+   "anteil": 0.7264651260472965
+  },
+  {
+   "service": "hyper",
+   "c": 3,
+   "rho": 0.9,
+   "D": 3.0,
+   "aufgeben": "alles",
+   "erholt": 5,
+   "anteil": 0.0006053268765133172
+  },
+  {
+   "service": "hyper",
+   "c": 3,
+   "rho": 0.9,
+   "D": 3.0,
+   "aufgeben": "bis_beginn",
+   "erholt": 5,
+   "anteil": 0.046714127768047065
+  },
+  {
+   "service": "hyper",
+   "c": 3,
+   "rho": 0.9,
+   "D": 10.0,
+   "aufgeben": "nichts",
+   "erholt": 0,
+   "anteil": 0.987713626257279
+  },
+  {
+   "service": "hyper",
+   "c": 3,
+   "rho": 0.9,
+   "D": 10.0,
+   "aufgeben": "wartende",
+   "erholt": 0,
+   "anteil": 0.7457715980835674
+  },
+  {
+   "service": "hyper",
+   "c": 3,
+   "rho": 0.9,
+   "D": 10.0,
+   "aufgeben": "alles",
+   "erholt": 5,
+   "anteil": 0.0005318744520427845
+  },
+  {
+   "service": "hyper",
+   "c": 3,
+   "rho": 0.9,
+   "D": 10.0,
+   "aufgeben": "bis_beginn",
+   "erholt": 5,
+   "anteil": 0.0440018808842029
+  },
+  {
+   "service": "hyper",
+   "c": 3,
+   "rho": 0.9,
+   "D": 30.0,
+   "aufgeben": "nichts",
+   "erholt": 0,
+   "anteil": 0.9594393305092235
+  },
+  {
+   "service": "hyper",
+   "c": 3,
+   "rho": 0.9,
+   "D": 30.0,
+   "aufgeben": "wartende",
+   "erholt": 0,
+   "anteil": 0.7357501787008977
+  },
+  {
+   "service": "hyper",
+   "c": 3,
+   "rho": 0.9,
+   "D": 30.0,
+   "aufgeben": "alles",
+   "erholt": 5,
+   "anteil": 0.0005868378133830302
+  },
+  {
+   "service": "hyper",
+   "c": 3,
+   "rho": 0.9,
+   "D": 30.0,
+   "aufgeben": "bis_beginn",
+   "erholt": 5,
+   "anteil": 0.03532737033894011
+  },
+  {
+   "service": "hyper",
+   "c": 10,
+   "rho": 0.5,
+   "D": 3.0,
+   "aufgeben": "nichts",
+   "erholt": 0,
+   "anteil": 0.9822008412846468
+  },
+  {
+   "service": "hyper",
+   "c": 10,
+   "rho": 0.5,
+   "D": 3.0,
+   "aufgeben": "wartende",
+   "erholt": 5,
+   "anteil": 0.1506724118490373
+  },
+  {
+   "service": "hyper",
+   "c": 10,
+   "rho": 0.5,
+   "D": 3.0,
+   "aufgeben": "alles",
+   "erholt": 5,
+   "anteil": 0.0
+  },
+  {
+   "service": "hyper",
+   "c": 10,
+   "rho": 0.5,
+   "D": 3.0,
+   "aufgeben": "bis_beginn",
+   "erholt": 5,
+   "anteil": 0.005578318956973018
+  },
+  {
+   "service": "hyper",
+   "c": 10,
+   "rho": 0.5,
+   "D": 10.0,
+   "aufgeben": "nichts",
+   "erholt": 0,
+   "anteil": 0.9252798171779748
+  },
+  {
+   "service": "hyper",
+   "c": 10,
+   "rho": 0.5,
+   "D": 10.0,
+   "aufgeben": "wartende",
+   "erholt": 5,
+   "anteil": 0.2382391897279826
+  },
+  {
+   "service": "hyper",
+   "c": 10,
+   "rho": 0.5,
+   "D": 10.0,
+   "aufgeben": "alles",
+   "erholt": 5,
+   "anteil": 5.120327700972862e-05
+  },
+  {
+   "service": "hyper",
+   "c": 10,
+   "rho": 0.5,
+   "D": 10.0,
+   "aufgeben": "bis_beginn",
+   "erholt": 5,
+   "anteil": 0.008997780758123134
+  },
+  {
+   "service": "hyper",
+   "c": 10,
+   "rho": 0.5,
+   "D": 30.0,
+   "aufgeben": "nichts",
+   "erholt": 0,
+   "anteil": 0.8733227393781299
+  },
+  {
+   "service": "hyper",
+   "c": 10,
+   "rho": 0.5,
+   "D": 30.0,
+   "aufgeben": "wartende",
+   "erholt": 5,
+   "anteil": 0.2830768202677044
+  },
+  {
+   "service": "hyper",
+   "c": 10,
+   "rho": 0.5,
+   "D": 30.0,
+   "aufgeben": "alles",
+   "erholt": 5,
+   "anteil": 4.587682073632297e-05
+  },
+  {
+   "service": "hyper",
+   "c": 10,
+   "rho": 0.5,
+   "D": 30.0,
+   "aufgeben": "bis_beginn",
+   "erholt": 5,
+   "anteil": 0.01230980384230949
+  },
+  {
+   "service": "hyper",
+   "c": 10,
+   "rho": 0.7,
+   "D": 3.0,
+   "aufgeben": "nichts",
+   "erholt": 0,
+   "anteil": 0.9849285189680274
+  },
+  {
+   "service": "hyper",
+   "c": 10,
+   "rho": 0.7,
+   "D": 3.0,
+   "aufgeben": "wartende",
+   "erholt": 0,
+   "anteil": 0.8619586787088753
+  },
+  {
+   "service": "hyper",
+   "c": 10,
+   "rho": 0.7,
+   "D": 3.0,
+   "aufgeben": "alles",
+   "erholt": 5,
+   "anteil": 4.4316419233325945e-05
+  },
+  {
+   "service": "hyper",
+   "c": 10,
+   "rho": 0.7,
+   "D": 3.0,
+   "aufgeben": "bis_beginn",
+   "erholt": 5,
+   "anteil": 0.007421254603453287
+  },
+  {
+   "service": "hyper",
+   "c": 10,
+   "rho": 0.7,
+   "D": 10.0,
+   "aufgeben": "nichts",
+   "erholt": 0,
+   "anteil": 0.9406818444100662
+  },
+  {
+   "service": "hyper",
+   "c": 10,
+   "rho": 0.7,
+   "D": 10.0,
+   "aufgeben": "wartende",
+   "erholt": 0,
+   "anteil": 0.8200737667604295
+  },
+  {
+   "service": "hyper",
+   "c": 10,
+   "rho": 0.7,
+   "D": 10.0,
+   "aufgeben": "alles",
+   "erholt": 5,
+   "anteil": 0.0
+  },
+  {
+   "service": "hyper",
+   "c": 10,
+   "rho": 0.7,
+   "D": 10.0,
+   "aufgeben": "bis_beginn",
+   "erholt": 5,
+   "anteil": 0.016572960074164166
+  },
+  {
+   "service": "hyper",
+   "c": 10,
+   "rho": 0.7,
+   "D": 30.0,
+   "aufgeben": "nichts",
+   "erholt": 0,
+   "anteil": 0.9189614965111735
+  },
+  {
+   "service": "hyper",
+   "c": 10,
+   "rho": 0.7,
+   "D": 30.0,
+   "aufgeben": "wartende",
+   "erholt": 0,
+   "anteil": 0.8045890181062338
+  },
+  {
+   "service": "hyper",
+   "c": 10,
+   "rho": 0.7,
+   "D": 30.0,
+   "aufgeben": "alles",
+   "erholt": 5,
+   "anteil": 1.823985408116735e-05
+  },
+  {
+   "service": "hyper",
+   "c": 10,
+   "rho": 0.7,
+   "D": 30.0,
+   "aufgeben": "bis_beginn",
+   "erholt": 5,
+   "anteil": 0.01615312090613783
+  },
+  {
+   "service": "hyper",
+   "c": 10,
+   "rho": 0.9,
+   "D": 3.0,
+   "aufgeben": "nichts",
+   "erholt": 0,
+   "anteil": 0.9984569524811503
+  },
+  {
+   "service": "hyper",
+   "c": 10,
+   "rho": 0.9,
+   "D": 3.0,
+   "aufgeben": "wartende",
+   "erholt": 0,
+   "anteil": 0.931016856762659
+  },
+  {
+   "service": "hyper",
+   "c": 10,
+   "rho": 0.9,
+   "D": 3.0,
+   "aufgeben": "alles",
+   "erholt": 5,
+   "anteil": 0.00014217167229429537
+  },
+  {
+   "service": "hyper",
+   "c": 10,
+   "rho": 0.9,
+   "D": 3.0,
+   "aufgeben": "bis_beginn",
+   "erholt": 5,
+   "anteil": 0.021775445659966135
+  },
+  {
+   "service": "hyper",
+   "c": 10,
+   "rho": 0.9,
+   "D": 10.0,
+   "aufgeben": "nichts",
+   "erholt": 0,
+   "anteil": 0.9660696945873655
+  },
+  {
+   "service": "hyper",
+   "c": 10,
+   "rho": 0.9,
+   "D": 10.0,
+   "aufgeben": "wartende",
+   "erholt": 0,
+   "anteil": 0.9000132716587068
+  },
+  {
+   "service": "hyper",
+   "c": 10,
+   "rho": 0.9,
+   "D": 10.0,
+   "aufgeben": "alles",
+   "erholt": 5,
+   "anteil": 0.00015944419285761281
+  },
+  {
+   "service": "hyper",
+   "c": 10,
+   "rho": 0.9,
+   "D": 10.0,
+   "aufgeben": "bis_beginn",
+   "erholt": 5,
+   "anteil": 0.02570481112839429
+  },
+  {
+   "service": "hyper",
+   "c": 10,
+   "rho": 0.9,
+   "D": 30.0,
+   "aufgeben": "nichts",
+   "erholt": 0,
+   "anteil": 0.949868551609641
+  },
+  {
+   "service": "hyper",
+   "c": 10,
+   "rho": 0.9,
+   "D": 30.0,
+   "aufgeben": "wartende",
+   "erholt": 0,
+   "anteil": 0.8816606636474649
+  },
+  {
+   "service": "hyper",
+   "c": 10,
+   "rho": 0.9,
+   "D": 30.0,
+   "aufgeben": "alles",
+   "erholt": 5,
+   "anteil": 5.976678183694898e-05
+  },
+  {
+   "service": "hyper",
+   "c": 10,
+   "rho": 0.9,
+   "D": 30.0,
+   "aufgeben": "bis_beginn",
+   "erholt": 5,
+   "anteil": 0.02577669475419774
+  },
+  {
+   "service": "hyper",
+   "c": 50,
+   "rho": 0.5,
+   "D": 3.0,
+   "aufgeben": "nichts",
+   "erholt": 0,
+   "anteil": 0.9752634868268082
+  },
+  {
+   "service": "hyper",
+   "c": 50,
+   "rho": 0.5,
+   "D": 3.0,
+   "aufgeben": "wartende",
+   "erholt": 0,
+   "anteil": 0.9110477304857485
+  },
+  {
+   "service": "hyper",
+   "c": 50,
+   "rho": 0.5,
+   "D": 3.0,
+   "aufgeben": "alles",
+   "erholt": 5,
+   "anteil": 2.433030792294453e-05
+  },
+  {
+   "service": "hyper",
+   "c": 50,
+   "rho": 0.5,
+   "D": 3.0,
+   "aufgeben": "bis_beginn",
+   "erholt": 5,
+   "anteil": 0.002863822289519496
+  },
+  {
+   "service": "hyper",
+   "c": 50,
+   "rho": 0.5,
+   "D": 10.0,
+   "aufgeben": "nichts",
+   "erholt": 0,
+   "anteil": 0.9261469959076576
+  },
+  {
+   "service": "hyper",
+   "c": 50,
+   "rho": 0.5,
+   "D": 10.0,
+   "aufgeben": "wartende",
+   "erholt": 0,
+   "anteil": 0.872977757937613
+  },
+  {
+   "service": "hyper",
+   "c": 50,
+   "rho": 0.5,
+   "D": 10.0,
+   "aufgeben": "alles",
+   "erholt": 5,
+   "anteil": 1.0135819987837017e-05
+  },
+  {
+   "service": "hyper",
+   "c": 50,
+   "rho": 0.5,
+   "D": 10.0,
+   "aufgeben": "bis_beginn",
+   "erholt": 5,
+   "anteil": 0.013602952323190753
+  },
+  {
+   "service": "hyper",
+   "c": 50,
+   "rho": 0.5,
+   "D": 30.0,
+   "aufgeben": "nichts",
+   "erholt": 0,
+   "anteil": 0.9016657244288355
+  },
+  {
+   "service": "hyper",
+   "c": 50,
+   "rho": 0.5,
+   "D": 30.0,
+   "aufgeben": "wartende",
+   "erholt": 0,
+   "anteil": 0.8541886788012507
+  },
+  {
+   "service": "hyper",
+   "c": 50,
+   "rho": 0.5,
+   "D": 30.0,
+   "aufgeben": "alles",
+   "erholt": 5,
+   "anteil": 3.659483233586236e-05
+  },
+  {
+   "service": "hyper",
+   "c": 50,
+   "rho": 0.5,
+   "D": 30.0,
+   "aufgeben": "bis_beginn",
+   "erholt": 5,
+   "anteil": 0.01610411780346096
+  },
+  {
+   "service": "hyper",
+   "c": 50,
+   "rho": 0.7,
+   "D": 3.0,
+   "aufgeben": "nichts",
+   "erholt": 0,
+   "anteil": 0.9834947992400884
+  },
+  {
+   "service": "hyper",
+   "c": 50,
+   "rho": 0.7,
+   "D": 3.0,
+   "aufgeben": "wartende",
+   "erholt": 0,
+   "anteil": 0.959409392851448
+  },
+  {
+   "service": "hyper",
+   "c": 50,
+   "rho": 0.7,
+   "D": 3.0,
+   "aufgeben": "alles",
+   "erholt": 5,
+   "anteil": 8.87350814144372e-06
+  },
+  {
+   "service": "hyper",
+   "c": 50,
+   "rho": 0.7,
+   "D": 3.0,
+   "aufgeben": "bis_beginn",
+   "erholt": 5,
+   "anteil": 0.0035422374241806816
+  },
+  {
+   "service": "hyper",
+   "c": 50,
+   "rho": 0.7,
+   "D": 10.0,
+   "aufgeben": "nichts",
+   "erholt": 0,
+   "anteil": 0.9431017709104801
+  },
+  {
+   "service": "hyper",
+   "c": 50,
+   "rho": 0.7,
+   "D": 10.0,
+   "aufgeben": "wartende",
+   "erholt": 0,
+   "anteil": 0.921235628843092
+  },
+  {
+   "service": "hyper",
+   "c": 50,
+   "rho": 0.7,
+   "D": 10.0,
+   "aufgeben": "alles",
+   "erholt": 5,
+   "anteil": 2.348129987755769e-05
+  },
+  {
+   "service": "hyper",
+   "c": 50,
+   "rho": 0.7,
+   "D": 10.0,
+   "aufgeben": "bis_beginn",
+   "erholt": 5,
+   "anteil": 0.012002860552746505
+  },
+  {
+   "service": "hyper",
+   "c": 50,
+   "rho": 0.7,
+   "D": 30.0,
+   "aufgeben": "nichts",
+   "erholt": 0,
+   "anteil": 0.9173473360895563
+  },
+  {
+   "service": "hyper",
+   "c": 50,
+   "rho": 0.7,
+   "D": 30.0,
+   "aufgeben": "wartende",
+   "erholt": 0,
+   "anteil": 0.8958604233851777
+  },
+  {
+   "service": "hyper",
+   "c": 50,
+   "rho": 0.7,
+   "D": 30.0,
+   "aufgeben": "alles",
+   "erholt": 5,
+   "anteil": 2.5109405001657817e-05
+  },
+  {
+   "service": "hyper",
+   "c": 50,
+   "rho": 0.7,
+   "D": 30.0,
+   "aufgeben": "bis_beginn",
+   "erholt": 5,
+   "anteil": 0.01776894460398666
+  },
+  {
+   "service": "hyper",
+   "c": 50,
+   "rho": 0.9,
+   "D": 3.0,
+   "aufgeben": "nichts",
+   "erholt": 0,
+   "anteil": 0.9973389800599964
+  },
+  {
+   "service": "hyper",
+   "c": 50,
+   "rho": 0.9,
+   "D": 3.0,
+   "aufgeben": "wartende",
+   "erholt": 0,
+   "anteil": 0.9843657091335805
+  },
+  {
+   "service": "hyper",
+   "c": 50,
+   "rho": 0.9,
+   "D": 3.0,
+   "aufgeben": "alles",
+   "erholt": 5,
+   "anteil": 1.4085770699867377e-05
+  },
+  {
+   "service": "hyper",
+   "c": 50,
+   "rho": 0.9,
+   "D": 3.0,
+   "aufgeben": "bis_beginn",
+   "erholt": 5,
+   "anteil": 0.004528077170642792
+  },
+  {
+   "service": "hyper",
+   "c": 50,
+   "rho": 0.9,
+   "D": 10.0,
+   "aufgeben": "nichts",
+   "erholt": 0,
+   "anteil": 0.9566743519091936
+  },
+  {
+   "service": "hyper",
+   "c": 50,
+   "rho": 0.9,
+   "D": 10.0,
+   "aufgeben": "wartende",
+   "erholt": 0,
+   "anteil": 0.9437692007724856
+  },
+  {
+   "service": "hyper",
+   "c": 50,
+   "rho": 0.9,
+   "D": 10.0,
+   "aufgeben": "alles",
+   "erholt": 5,
+   "anteil": 1.894182828555672e-05
+  },
+  {
+   "service": "hyper",
+   "c": 50,
+   "rho": 0.9,
+   "D": 10.0,
+   "aufgeben": "bis_beginn",
+   "erholt": 5,
+   "anteil": 0.01221918003487865
+  },
+  {
+   "service": "hyper",
+   "c": 50,
+   "rho": 0.9,
+   "D": 30.0,
+   "aufgeben": "nichts",
+   "erholt": 0,
+   "anteil": 0.9313735324105435
+  },
+  {
+   "service": "hyper",
+   "c": 50,
+   "rho": 0.9,
+   "D": 30.0,
+   "aufgeben": "wartende",
+   "erholt": 0,
+   "anteil": 0.9186308441313857
+  },
+  {
+   "service": "hyper",
+   "c": 50,
+   "rho": 0.9,
+   "D": 30.0,
+   "aufgeben": "alles",
+   "erholt": 5,
+   "anteil": 4.140216501277647e-05
+  },
+  {
+   "service": "hyper",
+   "c": 50,
+   "rho": 0.9,
+   "D": 30.0,
+   "aufgeben": "bis_beginn",
+   "erholt": 5,
+   "anteil": 0.023184609644525137
+  }
+ ],
+ "grundfall": [
+  {
+   "service": "exp",
+   "aufgeben": "nichts",
+   "erholt": 0,
+   "n": 20,
+   "verloren": 4694.95
+  },
+  {
+   "service": "exp",
+   "aufgeben": "wartende",
+   "erholt": 0,
+   "n": 20,
+   "verloren": 4337.4
+  },
+  {
+   "service": "exp",
+   "aufgeben": "alles",
+   "erholt": 20,
+   "n": 20,
+   "verloren": 41.9
+  },
+  {
+   "service": "exp",
+   "aufgeben": "bis_beginn",
+   "erholt": 20,
+   "n": 20,
+   "verloren": 37.9
+  },
+  {
+   "service": "fest",
+   "aufgeben": "nichts",
+   "erholt": 0,
+   "n": 20,
+   "verloren": 4708.6
+  },
+  {
+   "service": "fest",
+   "aufgeben": "wartende",
+   "erholt": 0,
+   "n": 20,
+   "verloren": 4708.6
+  },
+  {
+   "service": "fest",
+   "aufgeben": "alles",
+   "erholt": 0,
+   "n": 20,
+   "verloren": 4695.15
+  },
+  {
+   "service": "fest",
+   "aufgeben": "bis_beginn",
+   "erholt": 20,
+   "n": 20,
+   "verloren": 37.0
+  },
+  {
+   "service": "hyper",
+   "aufgeben": "nichts",
+   "erholt": 0,
+   "n": 20,
+   "verloren": 4662.65
+  },
+  {
+   "service": "hyper",
+   "aufgeben": "wartende",
+   "erholt": 0,
+   "n": 20,
+   "verloren": 4052.9
+  },
+  {
+   "service": "hyper",
+   "aufgeben": "alles",
+   "erholt": 20,
+   "n": 20,
+   "verloren": 0.05
+  },
+  {
+   "service": "hyper",
+   "aufgeben": "bis_beginn",
+   "erholt": 20,
+   "n": 20,
+   "verloren": 32.95
+  }
+ ]
+}

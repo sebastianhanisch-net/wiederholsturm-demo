@@ -1,0 +1,9288 @@
+{
+ "meta": {
+  "version": 1,
+  "tabelle": "regeln",
+  "laufzeit_s": 498,
+  "python": "3.14.6",
+  "numpy": "2.5.3",
+  "zufall": "numpy default_rng(SeedSequence([Zufalls-Seed, Zweck]))"
+ },
+ "stichprobe": {
+  "zeile": [
+   {
+    "erholt": 0,
+    "n": 5,
+    "verloren": 4709.0,
+    "anteil": 0.9377281199903582,
+    "versuche_spaet": 4.0
+   },
+   {
+    "erholt": 5,
+    "n": 5,
+    "verloren": 104.2,
+    "anteil": 0.020716978124748025,
+    "versuche_spaet": 1.0014169901113956
+   },
+   {
+    "erholt": 5,
+    "n": 5,
+    "verloren": 75.4,
+    "anteil": 0.014984414706629253,
+    "versuche_spaet": 1.00028392589514
+   }
+  ]
+ },
+ "grundfall": [
+  {
+   "regel": "naiv",
+   "erholt": 0,
+   "n": 20,
+   "verloren": 4727.45,
+   "anteil": 0.9384461807275933,
+   "versuche_spaet": 4.0
+  },
+  {
+   "regel": "ohne Wiederholungen",
+   "erholt": 20,
+   "n": 20,
+   "verloren": 866.3,
+   "anteil": 0.17203371591149982,
+   "versuche_spaet": 1.0
+  },
+  {
+   "regel": "Warteraum 50",
+   "erholt": 20,
+   "n": 20,
+   "verloren": 189.65,
+   "anteil": 0.03766646775076833,
+   "versuche_spaet": 1.0001060691930832
+  },
+  {
+   "regel": "Verwerfen ohne Reserve",
+   "erholt": 0,
+   "n": 20,
+   "verloren": 4370.5,
+   "anteil": 0.8675474055329971,
+   "versuche_spaet": 3.881036473008738
+  },
+  {
+   "regel": "Verwerfen mit Reserve 1",
+   "erholt": 20,
+   "n": 20,
+   "verloren": 277.4,
+   "anteil": 0.055030802461073704,
+   "versuche_spaet": 1.0001060691930832
+  },
+  {
+   "regel": "Verwerfen mit Reserve 3",
+   "erholt": 20,
+   "n": 20,
+   "verloren": 76.85,
+   "anteil": 0.015264757439173235,
+   "versuche_spaet": 1.0001060691930832
+  },
+  {
+   "regel": "neueste zuerst",
+   "erholt": 20,
+   "n": 20,
+   "verloren": 110.55,
+   "anteil": 0.02196437992385168,
+   "versuche_spaet": 1.0004244229664454
+  },
+  {
+   "regel": "wartende Aufgegebene entfernen",
+   "erholt": 0,
+   "n": 20,
+   "verloren": 4370.5,
+   "anteil": 0.8675474055329971,
+   "versuche_spaet": 3.881036473008738
+  },
+  {
+   "regel": "auch die laufende Bearbeitung beenden",
+   "erholt": 20,
+   "n": 20,
+   "verloren": 37.6,
+   "anteil": 0.007470037075182306,
+   "versuche_spaet": 1.0001060691930832
+  },
+  {
+   "regel": "Zeitlimit nur bis Beginn",
+   "erholt": 20,
+   "n": 20,
+   "verloren": 36.8,
+   "anteil": 0.007312789018242999,
+   "versuche_spaet": 1.0
+  }
+ ],
+ "raster_a": [
+  {
+   "lage": [
+    3,
+    0.5,
+    3.0,
+    1,
+    "exp"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 2,
+     "anteil": 0.7531078519830279
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.09589914879108533
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.03825241787595184
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.029388824866530338
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.033877721857210844
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.5,
+    3.0,
+    3,
+    "exp"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.980470777683054
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.09589914879108533
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.03489573509855755
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.01879954122811157
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.017798676242235946
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.5,
+    10.0,
+    1,
+    "exp"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.8972000728568634
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.16940752307616427
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.061135804236700245
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.03551540682027852
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.04677803242467339
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.5,
+    10.0,
+    3,
+    "exp"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.8972000728568634
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.16940752307616427
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.0668688212573485
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.012436908209904873
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.026987513646302023
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.5,
+    30.0,
+    1,
+    "exp"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.884434215680541
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.2534830414305329
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.08050163319524858
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.04985833954226565
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.07122209442856266
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.5,
+    30.0,
+    3,
+    "exp"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.884434215680541
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.2534830414305329
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.0770694912170098
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.021230336542332397
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.043309508644849136
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.7,
+    3.0,
+    1,
+    "exp"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9933436286286762
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.1449962586379827
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.08162982876553637
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.047523245863885115
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.05864711338518802
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.7,
+    3.0,
+    3,
+    "exp"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9933436286286762
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.1449962586379827
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.08183212737314312
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.0208383417863038
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.019122864842631662
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.7,
+    10.0,
+    1,
+    "exp"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9309031555473759
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.19560365799662477
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.04846152722982449
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.03417068509576841
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.04301481267791943
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.7,
+    10.0,
+    3,
+    "exp"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9309031555473759
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.19560365799662477
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.045411804600987385
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.017324724880451774
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.024604202688638842
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.7,
+    30.0,
+    1,
+    "exp"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9177058546985289
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.2705181793258509
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.06426748219256685
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.04459298229914692
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.0668686685367779
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.7,
+    30.0,
+    3,
+    "exp"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9177058546985289
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.2705181793258509
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.06683624688888826
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.02626204032309007
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.0419104182534945
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.9,
+    3.0,
+    1,
+    "exp"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 1.0
+    },
+    "ohne Wiederholungen": {
+     "erholt": 1,
+     "anteil": 0.4634050132108308
+    },
+    "Warteraum": {
+     "erholt": 3,
+     "anteil": 0.17009535850659568
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.11843812488677385
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.13725470256369646
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.9,
+    3.0,
+    3,
+    "exp"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 1.0
+    },
+    "ohne Wiederholungen": {
+     "erholt": 1,
+     "anteil": 0.4634050132108308
+    },
+    "Warteraum": {
+     "erholt": 4,
+     "anteil": 0.17883887478799493
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.10861209471036115
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.06123180694763888
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.9,
+    10.0,
+    1,
+    "exp"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9540418228508069
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.3155317890237178
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.05781222533430166
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.03895517026900916
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.0638857214401036
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.9,
+    10.0,
+    3,
+    "exp"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9540418228508069
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.3155317890237178
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.06193757144563822
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.02424793289619206
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.03381062686397065
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.9,
+    30.0,
+    1,
+    "exp"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9366482696071488
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.5223419014396005
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.06117230518191234
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.041175041521658164
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.05870298629020607
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.9,
+    30.0,
+    3,
+    "exp"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9366482696071488
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.5223419014396005
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.06020871327087603
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.02610113712222915
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.04135108511480451
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.5,
+    3.0,
+    1,
+    "exp"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 1,
+     "anteil": 0.9066174037288544
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.11043075372609504
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.03176551945974367
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.02721405178060094
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.023985049564868337
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.5,
+    3.0,
+    3,
+    "exp"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9745797861739953
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.11043075372609504
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.03136808824709203
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.01689792649137701
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.012088361708711023
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.5,
+    10.0,
+    1,
+    "exp"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9210647204662152
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.19391023505747268
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.058402827307931685
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.04440414565151264
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.05457527399148867
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.5,
+    10.0,
+    3,
+    "exp"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9210647204662152
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.19391023505747268
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.06368776828734754
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.022106691479150113
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.03251019026732118
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.5,
+    30.0,
+    1,
+    "exp"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.886472926351102
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.2657184848698562
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.08451090085441168
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.05067676452367097
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.07516784171250473
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.5,
+    30.0,
+    3,
+    "exp"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.886472926351102
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.2657184848698562
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.08560641161599095
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.022810538292092147
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.04046542215999098
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.7,
+    3.0,
+    1,
+    "exp"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9806657096594161
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.11619883490843966
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.027704515351870664
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.02464766079828495
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.020302675365047693
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.7,
+    3.0,
+    3,
+    "exp"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.980802142398144
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.11619883490843966
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.02634607557768141
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.01713868444340541
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.01161204987987437
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.7,
+    10.0,
+    1,
+    "exp"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.938450188286524
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.2020920900856818
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.04738403750101507
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.03358950043131122
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.047464167927051534
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.7,
+    10.0,
+    3,
+    "exp"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.938450188286524
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.2020920900856818
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.04654670439442931
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.021069945935801814
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.031001895182868465
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.7,
+    30.0,
+    1,
+    "exp"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9151019899940497
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.27863033705306484
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.06469895082892285
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.04700311704709089
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.06519328075380215
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.7,
+    30.0,
+    3,
+    "exp"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9151019899940497
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.27863033705306484
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.06458743046555925
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.024580742999347534
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.04308811701989247
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.9,
+    3.0,
+    1,
+    "exp"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 1.0
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.23870795570435427
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.09698765198549361
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.08884094987991079
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.06977036313692128
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.9,
+    3.0,
+    3,
+    "exp"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 1.0
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.23870795570435427
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.10005133271147833
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.10230932001364564
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.03711205147960274
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.9,
+    10.0,
+    1,
+    "exp"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9533581694560898
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.38646911911494597
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.04118024839134038
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.03514459019743096
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.04214055460712769
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.9,
+    10.0,
+    3,
+    "exp"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9533581694560898
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.38646911911494597
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.03850159963895764
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.026480547858140864
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.03053555129785588
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.9,
+    30.0,
+    1,
+    "exp"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9306396802439532
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.5157927650208047
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.052768380113346836
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.0428505422017794
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.0568834515225232
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.9,
+    30.0,
+    3,
+    "exp"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9306396802439532
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.5157927650208047
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.055386137392495774
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.03360287260436241
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.04433334161662617
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.5,
+    3.0,
+    1,
+    "exp"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.979634665329472
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.12493704248686503
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.034487127023497016
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.031176454047080047
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.025819674862875147
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.5,
+    3.0,
+    3,
+    "exp"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9797559307475359
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.12493704248686503
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.03440508177115674
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.021386500223007254
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.01405962762188962
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.5,
+    10.0,
+    1,
+    "exp"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9237346890188423
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.20316259847512522
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.06390745264837876
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.0475075409080792
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.05532000699063674
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.5,
+    10.0,
+    3,
+    "exp"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9237346890188423
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.20316259847512522
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.06467027704108372
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.021894976224375244
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.02981156484602085
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.5,
+    30.0,
+    1,
+    "exp"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.8980366920884097
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.2761575960935506
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.08437122073070377
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.05663970285382288
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.07637865694378651
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.5,
+    30.0,
+    3,
+    "exp"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.8980366920884097
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.2761575960935506
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.08474355304959647
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.02405375210628485
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.04224175504032604
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.7,
+    3.0,
+    1,
+    "exp"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9854880162034252
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.1195643766386264
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.025326935052730083
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.024708761965292092
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.019629516941377954
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.7,
+    3.0,
+    3,
+    "exp"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9854880162034252
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.1195643766386264
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.024574317898867253
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.018092036534023727
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.011931269103203235
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.7,
+    10.0,
+    1,
+    "exp"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.944936915766516
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.21567347066900835
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.04795677909116369
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.03918625230946231
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.04540879779330362
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.7,
+    10.0,
+    3,
+    "exp"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.944936915766516
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.21567347066900835
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.04756804994670198
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.022726910554597655
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.02821705352496596
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.7,
+    30.0,
+    1,
+    "exp"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9189740545037282
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.2907613081783963
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.06702478858468652
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.04703662137482502
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.06488697246125377
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.7,
+    30.0,
+    3,
+    "exp"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9189740545037282
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.2907613081783963
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.0662486283405099
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.024951385287549623
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.04032469673522082
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.9,
+    3.0,
+    1,
+    "exp"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9903879850955717
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.1816130098215086
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.06283215532812868
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.10344465335258395
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.03173850204753668
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.9,
+    3.0,
+    3,
+    "exp"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9934367894641898
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.1816130098215086
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.08022695733618648
+    },
+    "Verwerfen": {
+     "erholt": 1,
+     "anteil": 0.14449401710115442
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.017137461438274347
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.9,
+    10.0,
+    1,
+    "exp"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9533569755935624
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.39882717285551933
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.03998100605371145
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.03570652819507981
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.04056798504496297
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.9,
+    10.0,
+    3,
+    "exp"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9533569755935624
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.39882717285551933
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.03933959065653338
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.02663401877907398
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.030622491640503756
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.9,
+    30.0,
+    1,
+    "exp"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9338851248060323
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.5723486761466493
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.05395755075429208
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.04459619503925878
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.0574865527696093
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.9,
+    30.0,
+    3,
+    "exp"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9338851248060323
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.5723486761466493
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.0539110358726738
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.03251673038460194
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.043217098327474106
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.5,
+    3.0,
+    1,
+    "fest"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 3,
+     "anteil": 0.7731571359965315
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.07812111991171473
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.01958995190632054
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.014730733354666934
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.016594841859163177
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.5,
+    3.0,
+    3,
+    "fest"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9811874986432626
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.07812111991171473
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.01895164999294625
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.006297340423169599
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.008570470373116704
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.5,
+    10.0,
+    1,
+    "fest"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9165287268966196
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.19384686939967058
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.06233321709308674
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.04025388243183843
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.05336854785064896
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.5,
+    10.0,
+    3,
+    "fest"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9165287268966196
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.19384686939967058
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.06197604576246409
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.01748930536903654
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.03027585958224694
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.5,
+    30.0,
+    1,
+    "fest"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.8954697201518285
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.2699999918286544
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.0848393746261504
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.0496880358956074
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.07787240589682021
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.5,
+    30.0,
+    3,
+    "fest"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.8954697201518285
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.2699999918286544
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.08421896026776352
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.01824813341763987
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.04248698387561347
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.7,
+    3.0,
+    1,
+    "fest"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9862541558568605
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.0726851689949259
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.025727831124605628
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.01148900696173495
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.018843993613351928
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.7,
+    3.0,
+    3,
+    "fest"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9862541558568605
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.0726851689949259
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.024659542626299834
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.0068715053152512695
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.008270565582769488
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.7,
+    10.0,
+    1,
+    "fest"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9385484757967975
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.1964638739611687
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.04506696924660219
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.03112459649760118
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.04240881581893515
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.7,
+    10.0,
+    3,
+    "fest"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9385484757967975
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.1964638739611687
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.044793818585687636
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.014932186788823043
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.026345955325924975
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.7,
+    30.0,
+    1,
+    "fest"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9133238371612634
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.27522919700081827
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.06678862269892556
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.04179052639619753
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.06431398066739759
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.7,
+    30.0,
+    3,
+    "fest"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9133238371612634
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.27522919700081827
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.06654735387933781
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.019941951438032512
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.04021711235959605
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.9,
+    3.0,
+    1,
+    "fest"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9930658619198265
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.295601866435527
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.06199637664459582
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.026278806881404326
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.06114304868992417
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.9,
+    3.0,
+    3,
+    "fest"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9930658619198265
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.295601866435527
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.05899442838729012
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.01138381384202475
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.026234015911690577
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.9,
+    10.0,
+    1,
+    "fest"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9484390301197865
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.31776696354123396
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.039510106803721225
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.028416919994252325
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.044175031348722936
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.9,
+    10.0,
+    3,
+    "fest"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9484390301197865
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.31776696354123396
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.03886891143453001
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.018411704014557793
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.02703411569578972
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.9,
+    30.0,
+    1,
+    "fest"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9282970517905351
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.49599296112551833
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.05568355058232941
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.038301709977299925
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.05690739305008452
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.9,
+    30.0,
+    3,
+    "fest"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9282970517905351
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.49599296112551833
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.055434858752309656
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.023495223676700625
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.040641910194815035
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.5,
+    3.0,
+    1,
+    "fest"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9765933733536676
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.07513545709401163
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.020075578936684862
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.0148787907780114
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.017779693529236796
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.5,
+    3.0,
+    3,
+    "fest"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9765933733536676
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.07513545709401163
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.02001272538545922
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.007715158064976468
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.009561908497548594
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.5,
+    10.0,
+    1,
+    "fest"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9239020106415406
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.2032160465193004
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.062463762219486886
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.04248533687198595
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.05709238419629862
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.5,
+    10.0,
+    3,
+    "fest"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9239020106415406
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.2032160465193004
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.0622049873188821
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.018309747532573237
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.03206962444659412
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.5,
+    30.0,
+    1,
+    "fest"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.8986442810506141
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.27957288258091095
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.08565855641060235
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.049796454296570807
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.07717796498171643
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.5,
+    30.0,
+    3,
+    "fest"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.8986442810506141
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.27957288258091095
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.08517377531811578
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.01797401582131875
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.04299759349165179
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.7,
+    3.0,
+    1,
+    "fest"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9839749168793496
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.07573523774012103
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.01540799232736845
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.012558133786950445
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.014907417913409254
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.7,
+    3.0,
+    3,
+    "fest"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9839749168793496
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.07573523774012103
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.015272271623557387
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.008177112613988496
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.010121553681054232
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.7,
+    10.0,
+    1,
+    "fest"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9421258282851482
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.2188428517836723
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.04930137353875075
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.03596194204302942
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.047527477207533704
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.7,
+    10.0,
+    3,
+    "fest"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9421258282851482
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.2188428517836723
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.04882695629213413
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.0192406207841257
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.03029102803236027
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.7,
+    30.0,
+    1,
+    "fest"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9197770074875752
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.2886428912446696
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.06741394619552381
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.042108077386242455
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.06475435951920908
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.7,
+    30.0,
+    3,
+    "fest"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9197770074875752
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.2886428912446696
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.06710619231459676
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.019468739858013624
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.040408515520741525
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.9,
+    3.0,
+    1,
+    "fest"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.987066342445076
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.13612360484002756
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.014103668245710493
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.010936511495019305
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.02294400007184991
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.9,
+    3.0,
+    3,
+    "fest"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.987066342445076
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.13612360484002756
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.013676236326604413
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.008134039065015319
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.010866729197006575
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.9,
+    10.0,
+    1,
+    "fest"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9547447639735474
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.41001829039862675
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.04021982545568526
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.032231251484266935
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.04216137353594447
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.9,
+    10.0,
+    3,
+    "fest"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9547447639735474
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.41001829039862675
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.04006016236921863
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.022337021211074122
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.03108658265941125
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.9,
+    30.0,
+    1,
+    "fest"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9344412874168059
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.5272874398159466
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.05642486860852534
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.03921068149289836
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.058340418107362846
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.9,
+    30.0,
+    3,
+    "fest"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9344412874168059
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.5272874398159466
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.05621687663668383
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.024075186168560057
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.04259657755304573
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.5,
+    3.0,
+    1,
+    "fest"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9803493731578055
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.08477061243566718
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.023568523811506377
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.01812022463846882
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.02132082561406253
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.5,
+    3.0,
+    3,
+    "fest"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9803493731578055
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.08477061243566718
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.02336053319836921
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.010111911765851569
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.01333667802060878
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.5,
+    10.0,
+    1,
+    "fest"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.930071639285073
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.21169881144890662
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.06343496302138862
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.04330683522679459
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.0579310324326439
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.5,
+    10.0,
+    3,
+    "fest"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.930071639285073
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.21169881144890662
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.06298477900585533
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.01822379946194938
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.03232711891262429
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.5,
+    30.0,
+    1,
+    "fest"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9003019985285168
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.27804356574974504
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.08534369544676795
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.04990993746634551
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.07635354405456127
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.5,
+    30.0,
+    3,
+    "fest"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9003019985285168
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.27804356574974504
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.08488110896335187
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.017217160036966356
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.04195580074407999
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.7,
+    3.0,
+    1,
+    "fest"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9856535580674308
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.08081879715528663
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.01721981713054576
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.01407153653123602
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.016586306767357444
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.7,
+    3.0,
+    3,
+    "fest"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9856535580674308
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.08081879715528663
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.01713059176696706
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.008666143887849137
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.011208682017137105
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.7,
+    10.0,
+    1,
+    "fest"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9473923284765109
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.21834335477923986
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.04843906502635622
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.03506338035203066
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.04706168680417336
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.7,
+    10.0,
+    3,
+    "fest"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9473923284765109
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.21834335477923986
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.048165557666432386
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.018138425492461033
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.029807841389303997
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.7,
+    30.0,
+    1,
+    "fest"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9212162885046888
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.29134278635913763
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.06652603624513323
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.040956505241674615
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.06411701348894921
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.7,
+    30.0,
+    3,
+    "fest"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9212162885046888
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.29134278635913763
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.06617779948642773
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.01815920183394539
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.03934838875282122
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.9,
+    3.0,
+    1,
+    "fest"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9886733443169081
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.14119964443731173
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.012972436065393656
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.011272488766984504
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.013880663621458924
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.9,
+    3.0,
+    3,
+    "fest"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9886733443169081
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.14119964443731173
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.01288803137506321
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.008223043537176275
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.010268144376910383
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.9,
+    10.0,
+    1,
+    "fest"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9565487026102059
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.4040411306338486
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.039596041503504174
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.030775637188143672
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.04126629455072624
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.9,
+    10.0,
+    3,
+    "fest"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9565487026102059
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.4040411306338486
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.03943166104408934
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.020286535119434145
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.03003164108293092
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.9,
+    30.0,
+    1,
+    "fest"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9355171606534783
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.5713271856504968
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.05447482024059406
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.03780482307423809
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.05734313031159487
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.9,
+    30.0,
+    3,
+    "fest"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9355171606534783
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.5713271856504968
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.05427978397888831
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.023149897934879794
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.04179639341089472
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.5,
+    3.0,
+    1,
+    "hyper"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 3,
+     "anteil": 0.5458398519634301
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.15497200222427235
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.07352456074390924
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.03553293859977104
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.049382563348424856
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.5,
+    3.0,
+    3,
+    "hyper"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9865739207919983
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.15497200222427235
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.07014142103593475
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.01524291169080437
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.027440543056682726
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.5,
+    10.0,
+    1,
+    "hyper"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9244257214391292
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.23248522791986378
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.07216701667005253
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.05744926407034957
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.05811055064761951
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.5,
+    10.0,
+    3,
+    "hyper"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9264077034211111
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.23248522791986378
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.06821561851978752
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.03588291562039775
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.04285931823767979
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.5,
+    30.0,
+    1,
+    "hyper"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9177809092254202
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.29209154359252476
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.0916646715783047
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.06427189547568643
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.07980111107288271
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.5,
+    30.0,
+    3,
+    "hyper"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9177809092254202
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.29209154359252476
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.09394075374837153
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.03181243560906037
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.04081244297475475
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.7,
+    3.0,
+    1,
+    "hyper"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 1.0
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.253682315879684
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.145296658606368
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.08007863160284086
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.0947296196783554
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.7,
+    3.0,
+    3,
+    "hyper"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 1.0
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.253682315879684
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.14085820453473058
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.036579400582998155
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.047791996907967996
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.7,
+    10.0,
+    1,
+    "hyper"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9481173267295444
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.277121885686299
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.07448305290202038
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.04507344255023878
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.04760025126262139
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.7,
+    10.0,
+    3,
+    "hyper"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9481173267295444
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.277121885686299
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.0792246948340897
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.03420910235797178
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.04179409134249521
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.7,
+    30.0,
+    1,
+    "hyper"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9334157960712325
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.2979948567378504
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.06942801452838689
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.055963852498507084
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.06122215188490644
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.7,
+    30.0,
+    3,
+    "hyper"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9334157960712325
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.2979948567378504
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.07654124684191203
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.03613722676555975
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.04249572908628195
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.9,
+    3.0,
+    1,
+    "hyper"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 1.0
+    },
+    "ohne Wiederholungen": {
+     "erholt": 0,
+     "anteil": 0.586385188996527
+    },
+    "Warteraum": {
+     "erholt": 4,
+     "anteil": 0.22888983615625952
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.14476845303953864
+    },
+    "neueste zuerst": {
+     "erholt": 3,
+     "anteil": 0.1875499590464632
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.9,
+    3.0,
+    3,
+    "hyper"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 1.0
+    },
+    "ohne Wiederholungen": {
+     "erholt": 0,
+     "anteil": 0.586385188996527
+    },
+    "Warteraum": {
+     "erholt": 4,
+     "anteil": 0.21933810691381983
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.11478008416418928
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.11480899598051468
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.9,
+    10.0,
+    1,
+    "hyper"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9764057302910925
+    },
+    "ohne Wiederholungen": {
+     "erholt": 3,
+     "anteil": 0.5013263555077321
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.12472667823158246
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.0770810392623685
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.08480016718238946
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.9,
+    10.0,
+    3,
+    "hyper"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9764057302910925
+    },
+    "ohne Wiederholungen": {
+     "erholt": 3,
+     "anteil": 0.5013263555077321
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.1237122384202483
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.06322936645409323
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.06231112757898215
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.9,
+    30.0,
+    1,
+    "hyper"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9343422533651138
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.5470071872122373
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.07855666267715364
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.05216083260486626
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.07248477622167232
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.9,
+    30.0,
+    3,
+    "hyper"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9343422533651138
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.5470071872122373
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.07184237409927144
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.042224405164924525
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.05262373687142954
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.5,
+    3.0,
+    1,
+    "hyper"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9728914428425657
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.12646188719535187
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.03180548749000191
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.0265862866828645
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.021970367465628606
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.5,
+    3.0,
+    3,
+    "hyper"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9729541387673306
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.12646188719535187
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.024940301402778337
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.01352454446064752
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.012824188831908733
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.5,
+    10.0,
+    1,
+    "hyper"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9240993621529892
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.2134046567604623
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.06833501720871141
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.052707701531764115
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.057953444315322275
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.5,
+    10.0,
+    3,
+    "hyper"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9240993621529892
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.2134046567604623
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.07082509065808977
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.02521469782069553
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.0296574812873651
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.5,
+    30.0,
+    1,
+    "hyper"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.8997900098370952
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.2822104385249695
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.08440037490809879
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.05987350224960954
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.07621383113488528
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.5,
+    30.0,
+    3,
+    "hyper"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.8997900098370952
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.2822104385249695
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.08716912058324203
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.02753723554808507
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.03986239584379213
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.7,
+    3.0,
+    1,
+    "hyper"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9859605722978253
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.15283907627377352
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.045367156555340384
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.03282218500138205
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.03982710636918162
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.7,
+    3.0,
+    3,
+    "hyper"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9860983449729115
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.15283907627377352
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.04683176201659289
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.02009154136493774
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.018309019206873046
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.7,
+    10.0,
+    1,
+    "hyper"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9581320339210542
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.24646805804519167
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.054240165765329904
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.045741359114702215
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.045974112460072915
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.7,
+    10.0,
+    3,
+    "hyper"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9581320339210542
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.24646805804519167
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.05314553651302908
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.02633801107227065
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.029808897304803322
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.7,
+    30.0,
+    1,
+    "hyper"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9184171813220697
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.29673891646756817
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.06914922563747551
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.054098045222442256
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.06387069287632119
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.7,
+    30.0,
+    3,
+    "hyper"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9184171813220697
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.29673891646756817
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.06740876262144485
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.028098474981682962
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.035709652870118916
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.9,
+    3.0,
+    1,
+    "hyper"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9962715441435105
+    },
+    "ohne Wiederholungen": {
+     "erholt": 4,
+     "anteil": 0.3847558886003653
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.11404543250906587
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.08012597506115116
+    },
+    "neueste zuerst": {
+     "erholt": 4,
+     "anteil": 0.10017783741510829
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.9,
+    3.0,
+    3,
+    "hyper"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 1.0
+    },
+    "ohne Wiederholungen": {
+     "erholt": 4,
+     "anteil": 0.3847558886003653
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.11795133410424027
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.0685855427629446
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.06408391321986726
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.9,
+    10.0,
+    1,
+    "hyper"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9604691681279751
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.44554657797699243
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.058185772455367324
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.052031179877251255
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.06873525622764495
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.9,
+    10.0,
+    3,
+    "hyper"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9604691681279751
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.44554657797699243
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.052421358069066934
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.038379263170587374
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.04462089811109787
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.9,
+    30.0,
+    1,
+    "hyper"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9393004555615029
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.6428016336205878
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.06050464847507535
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.05163101679742094
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.06195142237115429
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.9,
+    30.0,
+    3,
+    "hyper"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9393004555615029
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.6428016336205878
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.06018765413761358
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.042430065619718516
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.04851315800409102
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.5,
+    3.0,
+    1,
+    "hyper"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9762715984308554
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.1321693147294372
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.031585621421940255
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.02775053331549553
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.026487367374909077
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.5,
+    3.0,
+    3,
+    "hyper"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9762840696512765
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.1321693147294372
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.027510903609206
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.014296090501387828
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.0123801192405947
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.5,
+    10.0,
+    1,
+    "hyper"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9283640097489956
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.21543781379326363
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.06269542710606399
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.04845254216524021
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.05563975903203944
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.5,
+    10.0,
+    3,
+    "hyper"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9283640097489956
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.21543781379326363
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.06230630041939902
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.0225899559031656
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.03157162832884363
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.5,
+    30.0,
+    1,
+    "hyper"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.8967831939524558
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.2762291529865751
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.08734294239168965
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.05920575975375854
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.07608182415784207
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.5,
+    30.0,
+    3,
+    "hyper"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.8967831939524558
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.2762291529865751
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.08326842651784219
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.026077418575770582
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.04115294893838621
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.7,
+    3.0,
+    1,
+    "hyper"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9853945895998473
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.13560609143924304
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.02540746545958537
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.024165514609127414
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.023457089143287937
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.7,
+    3.0,
+    3,
+    "hyper"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.98552865059211
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.13560609143924304
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.02315553234311572
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.01351973588688849
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.013992980618853562
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.7,
+    10.0,
+    1,
+    "hyper"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9498602464927665
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.2353966148580522
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.05213479566827441
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.041557468635248763
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.046584429655929877
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.7,
+    10.0,
+    3,
+    "hyper"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9498680837904663
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.2353966148580522
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.05126463098725609
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.023346720410773847
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.026772888680508155
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.7,
+    30.0,
+    1,
+    "hyper"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9216403223308258
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.29700052374377084
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.06554021492656606
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.050600149904739135
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.06452945267348043
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.7,
+    30.0,
+    3,
+    "hyper"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9216403223308258
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.29700052374377084
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.06828065891262075
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.028881238497944252
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.03909667806141872
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.9,
+    3.0,
+    1,
+    "hyper"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9963848950859928
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.21726052005943633
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.04947035901193604
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.04316945749666259
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.04558732427339848
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.9,
+    3.0,
+    3,
+    "hyper"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9967863829198675
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.21726052005943633
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.046367766320643475
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.0470673105172363
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.02475565352492889
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.9,
+    10.0,
+    1,
+    "hyper"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9599326216134596
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.44824160086139564
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.043867735017760534
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.04056831149607948
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.04515634041595175
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.9,
+    10.0,
+    3,
+    "hyper"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.95993892956779
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.44824160086139564
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.042494101311480965
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.032587618259039816
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.03091499377826228
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.9,
+    30.0,
+    1,
+    "hyper"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9390801781892787
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.5923945239046018
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.05530049782964176
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.0494807310782452
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.05658402219637162
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.9,
+    30.0,
+    3,
+    "hyper"
+   ],
+   "regeln": {
+    "naiv": {
+     "erholt": 0,
+     "anteil": 0.9390801781892787
+    },
+    "ohne Wiederholungen": {
+     "erholt": 5,
+     "anteil": 0.5923945239046018
+    },
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.05505186193741325
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.03695274049306315
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.04149164972886682
+    }
+   }
+  }
+ ],
+ "raster_b": [
+  {
+   "lage": [
+    3,
+    0.5,
+    3.0,
+    1,
+    "exp"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.013733995133189333
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.01144971691122439
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.013194316546999024
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.5,
+    3.0,
+    3,
+    "exp"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.0017178262537681961
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.0008521834742906415
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.0010552291595698295
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.5,
+    10.0,
+    1,
+    "exp"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.012138830560823492
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.006777115103418547
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.01482182939290454
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.5,
+    10.0,
+    3,
+    "exp"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.00017286084701815038
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.0
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.00017699115044247788
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.5,
+    30.0,
+    1,
+    "exp"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.020194056556714794
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.0060875336787541085
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.016963718538267322
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.5,
+    30.0,
+    3,
+    "exp"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.0002317481604080692
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.0
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.0
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.7,
+    3.0,
+    1,
+    "exp"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.039886972341401476
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.022593599139945096
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.03313563881686939
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.7,
+    3.0,
+    3,
+    "exp"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.008142300672489543
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.003105426748085417
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.005063416527946335
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.7,
+    10.0,
+    1,
+    "exp"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.01715857036909374
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.009277299048998561
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.013506595629461049
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.7,
+    10.0,
+    3,
+    "exp"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.0008117252457446452
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.00040567951318458417
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.0
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.7,
+    30.0,
+    1,
+    "exp"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.019137713880360663
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.009722378544754193
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.022785609438065103
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.7,
+    30.0,
+    3,
+    "exp"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.000906900752324441
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.00011952093424161389
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.0003001429517636746
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.9,
+    3.0,
+    1,
+    "exp"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.12705021123064228
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.09733995514516734
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.11210965566504376
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.9,
+    3.0,
+    3,
+    "exp"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.09181947179047084
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.0710577248338575
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.03887091362109584
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.9,
+    10.0,
+    1,
+    "exp"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.02444555014453756
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.021003510776846014
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.030098130982750028
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.9,
+    10.0,
+    3,
+    "exp"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.003998777445544209
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.00645332870827411
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.004077064130907496
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.9,
+    30.0,
+    1,
+    "exp"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.030577733591937876
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.019986114988219044
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.03416260284309005
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.9,
+    30.0,
+    3,
+    "exp"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.004891777964275272
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.0019301073907797887
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.004808416465115359
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.5,
+    3.0,
+    1,
+    "exp"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.012896056787259011
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.012505719558292924
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.010577432982320169
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.5,
+    3.0,
+    3,
+    "exp"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.0010592350360395795
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.0003096424914784264
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.0006168335192247727
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.5,
+    10.0,
+    1,
+    "exp"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.014211849968640241
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.0069133271271517
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.012607866532690932
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.5,
+    10.0,
+    3,
+    "exp"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.00026102330998496336
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.0
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 5.039052658100278e-05
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.5,
+    30.0,
+    1,
+    "exp"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.021269603107013695
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.007064741995063936
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.020889136032076
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.5,
+    30.0,
+    3,
+    "exp"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.000391699224057094
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.0
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 9.270446322015846e-05
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.7,
+    3.0,
+    1,
+    "exp"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.017345749464343953
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.016116680107829164
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.013008208068293298
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.7,
+    3.0,
+    3,
+    "exp"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.005809260597453309
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.003926158549333982
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.001565219473566902
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.7,
+    10.0,
+    1,
+    "exp"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.01610397496045459
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.008909778901924894
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.01718266776853911
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.7,
+    10.0,
+    3,
+    "exp"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.0009449491608158713
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.00011658966567638499
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.0003509262466034747
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.7,
+    30.0,
+    1,
+    "exp"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.021920825992310593
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.010295368855868717
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.023276854916006166
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.7,
+    30.0,
+    3,
+    "exp"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.0011030139198014949
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 3.636374214425985e-05
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.00048803046129599747
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.9,
+    3.0,
+    1,
+    "exp"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.0914651509144735
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.07006668581868493
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.05323047063156426
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.9,
+    3.0,
+    3,
+    "exp"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 4,
+     "anteil": 0.12866567223308145
+    },
+    "Verwerfen": {
+     "erholt": 4,
+     "anteil": 0.12196435668292563
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.011853288184692501
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.9,
+    10.0,
+    1,
+    "exp"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.024569240694357213
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.017029565367361207
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.024685534125221585
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.9,
+    10.0,
+    3,
+    "exp"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.004180259366503363
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.002994884385869969
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.0029022850893667303
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.9,
+    30.0,
+    1,
+    "exp"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.029850086788075998
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.02115077476262948
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.03231274570108604
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.9,
+    30.0,
+    3,
+    "exp"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.004738773408939545
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.0017204324969010392
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.0043468982656830555
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.5,
+    3.0,
+    1,
+    "exp"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.01858712883389632
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.01587601506124349
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.010149237709356752
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.5,
+    3.0,
+    3,
+    "exp"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.0024797235198240957
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.0011371434226171238
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.00015926071228116644
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.5,
+    10.0,
+    1,
+    "exp"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.014693569844961807
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.0072716509646255974
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.013152542643469451
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.5,
+    10.0,
+    3,
+    "exp"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.0002963855661357503
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 1.0192640913260625e-05
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 3.065509231493854e-05
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.5,
+    30.0,
+    1,
+    "exp"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.019915900547080537
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.007273748657014835
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.01832942209866196
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.5,
+    30.0,
+    3,
+    "exp"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.0003160909460953985
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 4.587261175715039e-06
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 6.411679136148317e-05
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.7,
+    3.0,
+    1,
+    "exp"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.018071157326111396
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.01664009535067594
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.010639171986891797
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.7,
+    3.0,
+    3,
+    "exp"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.005384839363241612
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.004613278226209136
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.00041953073662856163
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.7,
+    10.0,
+    1,
+    "exp"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.015743325503654045
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.01193335874116393
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.01669557411295946
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.7,
+    10.0,
+    3,
+    "exp"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.0007342922273837111
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.0002496034985428423
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.0004676415791505104
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.7,
+    30.0,
+    1,
+    "exp"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.0218102731058508
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.012280151473043358
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.023709386170840153
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.7,
+    30.0,
+    3,
+    "exp"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.0010584551488820408
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 9.320558767274407e-05
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.00047355412109565667
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.9,
+    3.0,
+    1,
+    "exp"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.13356000904313356
+    },
+    "Verwerfen": {
+     "erholt": 3,
+     "anteil": 0.12915927665559274
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.02372399806451452
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.9,
+    3.0,
+    3,
+    "exp"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 0,
+     "anteil": 0.1431088992166135
+    },
+    "Verwerfen": {
+     "erholt": 2,
+     "anteil": 0.13514620690636575
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.0042611296287749295
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.9,
+    10.0,
+    1,
+    "exp"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.021912575053953505
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.02244745867198511
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.02470418256781464
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.9,
+    10.0,
+    3,
+    "exp"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.0046764365974973614
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.004113903865128498
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.003796422735454041
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.9,
+    30.0,
+    1,
+    "exp"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.029868559329752527
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.026737887247143842
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.03430018636271641
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.9,
+    30.0,
+    3,
+    "exp"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.005656797730001757
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.003761849622027759
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.00524166204113416
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.5,
+    3.0,
+    1,
+    "fest"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.006479478821221835
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.003944454727300274
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.004804956696817865
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.5,
+    3.0,
+    3,
+    "fest"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.0004060913705583757
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.0
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.0
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.5,
+    10.0,
+    1,
+    "fest"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.012033985263274583
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.00486929089824385
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.011984284834600914
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.5,
+    10.0,
+    3,
+    "fest"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.0003476843677848703
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.0
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.0
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.5,
+    30.0,
+    1,
+    "fest"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.020883215473687076
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.006422474964324627
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.018425270558545405
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.5,
+    30.0,
+    3,
+    "fest"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.0006205213196227467
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.0
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 7.760962359332557e-05
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.7,
+    3.0,
+    1,
+    "fest"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.005677750323739896
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.0036913828697876794
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.005963697373601269
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.7,
+    3.0,
+    3,
+    "fest"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.0
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.00015822784810126583
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.0001497005988023952
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.7,
+    10.0,
+    1,
+    "fest"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.014785662235939056
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.006508474064636803
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.014164435703400707
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.7,
+    10.0,
+    3,
+    "fest"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.000129366106080207
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.000129366106080207
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.00026477572016280686
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.7,
+    30.0,
+    1,
+    "fest"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.02054165497528069
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.007153952745467989
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.023688938428360874
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.7,
+    30.0,
+    3,
+    "fest"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.0006616834375332755
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 5.918910920390648e-05
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.0003588192991897486
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.9,
+    3.0,
+    1,
+    "fest"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.01617326116741547
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.011908301151858633
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.04068250655260368
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.9,
+    3.0,
+    3,
+    "fest"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.0018789731520155114
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.0005815308714044508
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.004261161031090375
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.9,
+    10.0,
+    1,
+    "fest"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.01747714006540265
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.011647979881552011
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.022527203427318433
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.9,
+    10.0,
+    3,
+    "fest"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.003182110842985271
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.0011555679581211683
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.0021012654999990367
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.9,
+    30.0,
+    1,
+    "fest"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.02939291104181361
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.01578061851586371
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.030559183372657207
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.9,
+    30.0,
+    3,
+    "fest"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.004832839445792812
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.0007356148268885252
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.003955199810423017
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.5,
+    3.0,
+    1,
+    "fest"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.004988972692298277
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.002336495741729029
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.004734276423822098
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.5,
+    3.0,
+    3,
+    "fest"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.00024491946703125375
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.0
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 6.009615384615385e-05
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.5,
+    10.0,
+    1,
+    "fest"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.015327892487178928
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.006298771811921384
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.013929746825469344
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.5,
+    10.0,
+    3,
+    "fest"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 5.274261603375527e-05
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.0
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.0
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.5,
+    30.0,
+    1,
+    "fest"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.021260248477017372
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.006598256944239736
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.019781995671980745
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.5,
+    30.0,
+    3,
+    "fest"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.00037025376340598385
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.0
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 6.917226830840481e-05
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.7,
+    3.0,
+    1,
+    "fest"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.005839685723208456
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.0039062878393353855
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.005654158802435007
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.7,
+    3.0,
+    3,
+    "fest"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.0002679957214980976
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 4.421843908910016e-05
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.0001333706009371309
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.7,
+    10.0,
+    1,
+    "fest"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.01693011738841474
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.009128383516803631
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.0172045600187288
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.7,
+    10.0,
+    3,
+    "fest"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.001019231745877051
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 7.761850433577703e-05
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.0005443018387023383
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.7,
+    30.0,
+    1,
+    "fest"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.023105911906990333
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.008316764518696933
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.023741257777890837
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.7,
+    30.0,
+    3,
+    "fest"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.0011548213167120363
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 1.8055430170623815e-05
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.00048695719001476384
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.9,
+    3.0,
+    1,
+    "fest"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.0067750008374056914
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.005425424649361682
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.011810000717269896
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.9,
+    3.0,
+    3,
+    "fest"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.0015577251216562181
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.000742794500053126
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.0014518062240572887
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.9,
+    10.0,
+    1,
+    "fest"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.022977546178321893
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.015513812250124853
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.025183055632200295
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.9,
+    10.0,
+    3,
+    "fest"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.004434634959774122
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.001210968729430602
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.003665974017085234
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.9,
+    30.0,
+    1,
+    "fest"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.03005614639163786
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.016963788163006158
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.03350488561932207
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.9,
+    30.0,
+    3,
+    "fest"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.0049927038254821915
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.0006668191999474726
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.004260062338513701
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.5,
+    3.0,
+    1,
+    "fest"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.0057141106333752825
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.0032375420703053084
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.00531245067879904
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.5,
+    3.0,
+    3,
+    "fest"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 8.535698455260748e-05
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 1.220032940889404e-05
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 1.220032940889404e-05
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.5,
+    10.0,
+    1,
+    "fest"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.014945216680192214
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.0059230015873016
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.013582536527656957
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.5,
+    10.0,
+    3,
+    "fest"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.00028584304464939896
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.0
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 5.0941040663626464e-05
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.5,
+    30.0,
+    1,
+    "fest"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.019719213754019905
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.006215422320070788
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.01852796276412596
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.5,
+    30.0,
+    3,
+    "fest"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.00033424122744728213
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.0
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 6.40735855164028e-05
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.7,
+    3.0,
+    1,
+    "fest"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.006187810059400284
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.003922646598786033
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.005893341263544668
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.7,
+    3.0,
+    3,
+    "fest"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.00032088647217018364
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 3.560997174797129e-05
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.00013358506719046804
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.7,
+    10.0,
+    1,
+    "fest"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.015886337435846668
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.00790843644420577
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.01717532119888182
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.7,
+    10.0,
+    3,
+    "fest"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.0008050649732147093
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 3.122992812092555e-05
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.0003126124509603815
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.7,
+    30.0,
+    1,
+    "fest"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.02180133168220193
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.007290923135990185
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.023577667558194213
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.7,
+    30.0,
+    3,
+    "fest"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.0009837809777945047
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 2.1519178254404725e-05
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.0005094921621552136
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.9,
+    3.0,
+    1,
+    "fest"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.0066627554143835425
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.005531215789739639
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.007471362055935233
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.9,
+    3.0,
+    3,
+    "fest"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.001068197718584905
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.00042144773349993986
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.000794347211091917
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.9,
+    10.0,
+    1,
+    "fest"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.02112147005858884
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.014539148661153217
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.023209023263974164
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.9,
+    10.0,
+    3,
+    "fest"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.003703436835299164
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.0009788447285273506
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.003014432565964162
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.9,
+    30.0,
+    1,
+    "fest"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.029986993739620955
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.017230905762315972
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.034160915645999206
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.9,
+    30.0,
+    3,
+    "fest"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.0056221588969556585
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.0008326347156968527
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.004768591882427314
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.5,
+    3.0,
+    1,
+    "hyper"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.025592470141943924
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.018596870884887096
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.024495960952236818
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.5,
+    3.0,
+    3,
+    "hyper"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.0012184804589162642
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.0006097560975609756
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.002275421321332369
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.5,
+    10.0,
+    1,
+    "hyper"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.031166424452955737
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.015215874494780238
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.029621604978378235
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.5,
+    10.0,
+    3,
+    "hyper"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.0007036972170953068
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.00017286084701815038
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.0017520891214297244
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.5,
+    30.0,
+    1,
+    "hyper"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.0295818997320224
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.015021634857589256
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.02275520161473222
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.5,
+    30.0,
+    3,
+    "hyper"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.0007738416913278975
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.0
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 7.785130400934215e-05
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.7,
+    3.0,
+    1,
+    "hyper"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.09550279914895562
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.04682951387250979
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.07788796490045688
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.7,
+    3.0,
+    3,
+    "hyper"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.039490583271878016
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.006518751871386963
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.019533084214966617
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.7,
+    10.0,
+    1,
+    "hyper"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.030590831035655637
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.02382450730507337
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.024877319351607367
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.7,
+    10.0,
+    3,
+    "hyper"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.00988331054767411
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.0009491000732011242
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.0012103468277986328
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.7,
+    30.0,
+    1,
+    "hyper"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.02665426840553651
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.012710888771992293
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.02327441553168632
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.7,
+    30.0,
+    3,
+    "hyper"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.0016216675048470706
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.00023974147463258168
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.00048380113289357186
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.9,
+    3.0,
+    1,
+    "hyper"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.165789602567682
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.12203837380345087
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.14145739906514856
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.9,
+    3.0,
+    3,
+    "hyper"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.13069385677525477
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.07021327959493158
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.06815465293684933
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.9,
+    10.0,
+    1,
+    "hyper"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.07134966098910399
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.0398886514951646
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.06005002915060875
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.9,
+    10.0,
+    3,
+    "hyper"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.05397499160763554
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.014145361219598297
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.011522881150984456
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.9,
+    30.0,
+    1,
+    "hyper"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.039612022285004475
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.03407770279734562
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.03736260971673314
+    }
+   }
+  },
+  {
+   "lage": [
+    3,
+    0.9,
+    30.0,
+    3,
+    "hyper"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.014212103414388005
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.009731182535505822
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.006027374023019146
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.5,
+    3.0,
+    1,
+    "hyper"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.018741372193124932
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.011419841184454056
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.013296760944534167
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.5,
+    3.0,
+    3,
+    "hyper"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.0024183347260284963
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.0004229405027463961
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.0004969735566278824
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.5,
+    10.0,
+    1,
+    "hyper"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.021122147655067466
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.011439678448541737
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.01676780243307489
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.5,
+    10.0,
+    3,
+    "hyper"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.0006676432315297915
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.0
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.00025676049188308816
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.5,
+    30.0,
+    1,
+    "hyper"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.02518194704912279
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.011823727898686711
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.019865014094021177
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.5,
+    30.0,
+    3,
+    "hyper"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.0005533220969656508
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 4.59510636347674e-05
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.0001392617338206008
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.7,
+    3.0,
+    1,
+    "hyper"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.025813578973642747
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.01798533382354852
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.022475350807123713
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.7,
+    3.0,
+    3,
+    "hyper"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.007125278286401146
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.002485999545915909
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.002629008413950844
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.7,
+    10.0,
+    1,
+    "hyper"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.024890230048820884
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.017660253561300385
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.021003150803621244
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.7,
+    10.0,
+    3,
+    "hyper"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.004402811662150436
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.0010272071475163872
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.0007132254881802482
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.7,
+    30.0,
+    1,
+    "hyper"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.026458210953661083
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.019876750971235625
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.025990382108273778
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.7,
+    30.0,
+    3,
+    "hyper"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.0017408618051684443
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.0003097352884328147
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.0006712667096621116
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.9,
+    3.0,
+    1,
+    "hyper"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.09098607350082186
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.06211516186349515
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.07533431565366813
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.9,
+    3.0,
+    3,
+    "hyper"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.10871509030251073
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.05229698521175565
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.03306164747880866
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.9,
+    10.0,
+    1,
+    "hyper"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.0377145336512089
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.03105353007526866
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.04043579179733324
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.9,
+    10.0,
+    3,
+    "hyper"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.01613855422623111
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.008925770873904223
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.0075889742961285185
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.9,
+    30.0,
+    1,
+    "hyper"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.03984060506545362
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.032783830314018436
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.03288275848782822
+    }
+   }
+  },
+  {
+   "lage": [
+    10,
+    0.9,
+    30.0,
+    3,
+    "hyper"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.009908620285133136
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.00675999921941592
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.005778264358389428
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.5,
+    3.0,
+    1,
+    "hyper"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.01574491616507748
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.013282308677868507
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.011067509086297422
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.5,
+    3.0,
+    3,
+    "hyper"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.0007827231530358903
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.0004772697365577898
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.00017150659878476153
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.5,
+    10.0,
+    1,
+    "hyper"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.017091002695883737
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.010134112026517025
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.013543596748522308
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.5,
+    10.0,
+    3,
+    "hyper"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.0004509152237166001
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 2.0323839940665518e-05
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 4.1011281374291153e-05
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.5,
+    30.0,
+    1,
+    "hyper"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.020718253002018735
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.009354643037142195
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.018213311104100616
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.5,
+    30.0,
+    3,
+    "hyper"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.000498147138208443
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 4.546177801013797e-06
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 7.786416713803392e-05
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.7,
+    3.0,
+    1,
+    "hyper"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.016703783638209308
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.014216016552611722
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.013422780914697906
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.7,
+    3.0,
+    3,
+    "hyper"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.0029096986799265964
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.001888931475588982
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.0010855731756478095
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.7,
+    10.0,
+    1,
+    "hyper"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.02104680457888314
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.016802441381674926
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.018485221579123183
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.7,
+    10.0,
+    3,
+    "hyper"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.0014925362218880661
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.0004144838633579009
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.0004925369175370413
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.7,
+    30.0,
+    1,
+    "hyper"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.023778244046285608
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.016075244953999326
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.025081486021375148
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.7,
+    30.0,
+    3,
+    "hyper"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.0011051135552665671
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.0001219488082095621
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.0005240217538211407
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.9,
+    3.0,
+    1,
+    "hyper"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.052745147031771
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.04511263688877135
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.029705710225523006
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.9,
+    3.0,
+    3,
+    "hyper"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.05690418432352198
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.059180191958802565
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.008574151701879558
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.9,
+    10.0,
+    1,
+    "hyper"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.029664112391115365
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.030266974686666025
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.027687476074503038
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.9,
+    10.0,
+    3,
+    "hyper"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.009743353970569763
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.007104652897988693
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.004069062735673666
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.9,
+    30.0,
+    1,
+    "hyper"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.03290193086392796
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.03227005993314509
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.03278596758628708
+    }
+   }
+  },
+  {
+   "lage": [
+    50,
+    0.9,
+    30.0,
+    3,
+    "hyper"
+   ],
+   "regeln": {
+    "Warteraum": {
+     "erholt": 5,
+     "anteil": 0.006028014157198199
+    },
+    "Verwerfen": {
+     "erholt": 5,
+     "anteil": 0.007004082716377856
+    },
+    "neueste zuerst": {
+     "erholt": 5,
+     "anteil": 0.00476572097165177
+    }
+   }
+  }
+ ],
+ "geduld": [
+  {
+   "regel": "naiv",
+   "fest": {
+    "erholt": 0,
+    "verloren": 4666.65
+   },
+   "gleich": {
+    "erholt": 0,
+    "verloren": 4704.05
+   },
+   "exp": {
+    "erholt": 0,
+    "verloren": 4836.6
+   }
+  },
+  {
+   "regel": "ohne Wiederholungen",
+   "fest": {
+    "erholt": 20,
+    "verloren": 829.35
+   },
+   "gleich": {
+    "erholt": 20,
+    "verloren": 834.75
+   },
+   "exp": {
+    "erholt": 16,
+    "verloren": 1240.8
+   }
+  },
+  {
+   "regel": "Warteraum 50",
+   "fest": {
+    "erholt": 20,
+    "verloren": 182.15
+   },
+   "gleich": {
+    "erholt": 20,
+    "verloren": 219.65
+   },
+   "exp": {
+    "erholt": 19,
+    "verloren": 692.25
+   }
+  },
+  {
+   "regel": "Verwerfen, Alter > 10",
+   "fest": {
+    "erholt": 0,
+    "verloren": 4300.2
+   },
+   "gleich": {
+    "erholt": 0,
+    "verloren": 2054.95
+   },
+   "exp": {
+    "erholt": 0,
+    "verloren": 2652.15
+   }
+  },
+  {
+   "regel": "Verwerfen, Alter > 7",
+   "fest": {
+    "erholt": 20,
+    "verloren": 66.45
+   },
+   "gleich": {
+    "erholt": 20,
+    "verloren": 273.25
+   },
+   "exp": {
+    "erholt": 0,
+    "verloren": 1893.75
+   }
+  },
+  {
+   "regel": "Verwerfen, Alter > 3",
+   "fest": {
+    "erholt": 20,
+    "verloren": 83.1
+   },
+   "gleich": {
+    "erholt": 20,
+    "verloren": 72.7
+   },
+   "exp": {
+    "erholt": 20,
+    "verloren": 445.1
+   }
+  },
+  {
+   "regel": "neueste zuerst",
+   "fest": {
+    "erholt": 20,
+    "verloren": 99.4
+   },
+   "gleich": {
+    "erholt": 20,
+    "verloren": 94.25
+   },
+   "exp": {
+    "erholt": 20,
+    "verloren": 159.1
+   }
+  },
+  {
+   "regel": "Zeitlimit nur bis Beginn",
+   "fest": {
+    "erholt": 20,
+    "verloren": 27.6
+   },
+   "gleich": {
+    "erholt": 20,
+    "verloren": 39.5
+   },
+   "exp": {
+    "erholt": 20,
+    "verloren": 89.45
+   }
+  }
+ ],
+ "falsch": [
+  {
+   "regel": "naiv",
+   "D": [
+    3.0,
+    5.0,
+    7.0,
+    10.0,
+    15.0,
+    30.0
+   ],
+   "erholt": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "anteil": [
+    0.9894710437059796,
+    0.9726218155465627,
+    0.9624605166762004,
+    0.9461554404274415,
+    0.923224276669657,
+    0.9178354954902572
+   ]
+  },
+  {
+   "regel": "Warteraum 50",
+   "D": [
+    3.0,
+    5.0,
+    7.0,
+    10.0,
+    15.0,
+    30.0
+   ],
+   "erholt": [
+    0,
+    20,
+    20,
+    20,
+    20,
+    20
+   ],
+   "anteil": [
+    0.9891698015315062,
+    0.12138310408038178,
+    0.0448344226484245,
+    0.04907901974990588,
+    0.07236697652517551,
+    0.0764039968688206
+   ]
+  },
+  {
+   "regel": "Verwerfen, Alter > 7",
+   "D": [
+    3.0,
+    5.0,
+    7.0,
+    10.0,
+    15.0,
+    30.0
+   ],
+   "erholt": [
+    0,
+    0,
+    0,
+    20,
+    20,
+    20
+   ],
+   "anteil": [
+    0.9894710437059796,
+    0.9726218155465627,
+    0.8892034035399007,
+    0.024286536629597393,
+    0.030726305777891157,
+    0.03720807189939297
+   ]
+  },
+  {
+   "regel": "neueste zuerst",
+   "D": [
+    3.0,
+    5.0,
+    7.0,
+    10.0,
+    15.0,
+    30.0
+   ],
+   "erholt": [
+    20,
+    20,
+    20,
+    20,
+    20,
+    20
+   ],
+   "anteil": [
+    0.014304964787798097,
+    0.016841624267910242,
+    0.02200116806463461,
+    0.02869579760447811,
+    0.041492680700449876,
+    0.041128168854435425
+   ]
+  }
+ ],
+ "normal": [
+  {
+   "rho": 0.7,
+   "regel": "Ankunftsfolge, unbegrenzt",
+   "zweiter_versuch": 7.415163385691039e-05,
+   "ohne_erfolg": 0.0,
+   "quantil999": 6.9760994060668695,
+   "median": 0.7753195721515894,
+   "zusammengebrochen": 0,
+   "laeufe": 20
+  },
+  {
+   "rho": 0.7,
+   "regel": "Warteraum 50",
+   "zweiter_versuch": 7.415163385691039e-05,
+   "ohne_erfolg": 0.0,
+   "quantil999": 6.9760994060668695,
+   "median": 0.7753195721515894,
+   "zusammengebrochen": 0,
+   "laeufe": 20
+  },
+  {
+   "rho": 0.7,
+   "regel": "Verwerfen, Alter > 7",
+   "zweiter_versuch": 7.415163385691039e-05,
+   "ohne_erfolg": 0.0,
+   "quantil999": 6.9760994060668695,
+   "median": 0.7753195721515894,
+   "zusammengebrochen": 0,
+   "laeufe": 20
+  },
+  {
+   "rho": 0.7,
+   "regel": "neueste zuerst",
+   "zweiter_versuch": 0.00027930567131888225,
+   "ohne_erfolg": 0.0,
+   "quantil999": 7.866219430922041,
+   "median": 0.7502478553577105,
+   "zusammengebrochen": 0,
+   "laeufe": 20
+  },
+  {
+   "rho": 0.9,
+   "regel": "Ankunftsfolge, unbegrenzt",
+   "zweiter_versuch": 0.0002299937510545635,
+   "ohne_erfolg": 0.0,
+   "quantil999": 8.416676447568971,
+   "median": 1.3399949128052682,
+   "zusammengebrochen": 0,
+   "laeufe": 20
+  },
+  {
+   "rho": 0.9,
+   "regel": "Warteraum 50",
+   "zweiter_versuch": 0.0009556233282659277,
+   "ohne_erfolg": 0.00025540839271880305,
+   "quantil999": 8.287512683616008,
+   "median": 1.335082106343613,
+   "zusammengebrochen": 0,
+   "laeufe": 20
+  },
+  {
+   "rho": 0.9,
+   "regel": "Verwerfen, Alter > 7",
+   "zweiter_versuch": 0.0002385265301532663,
+   "ohne_erfolg": 0.0,
+   "quantil999": 8.425865160513712,
+   "median": 1.3400170726654879,
+   "zusammengebrochen": 0,
+   "laeufe": 20
+  },
+  {
+   "rho": 0.9,
+   "regel": "neueste zuerst",
+   "zweiter_versuch": 0.032860232326773854,
+   "ohne_erfolg": 0.00023174695258518504,
+   "quantil999": 25.300253086329754,
+   "median": 0.9851579382133856,
+   "zusammengebrochen": 0,
+   "laeufe": 20
+  },
+  {
+   "rho": 0.95,
+   "regel": "Ankunftsfolge, unbegrenzt",
+   "zweiter_versuch": 0.4140853284865317,
+   "ohne_erfolg": 0.4129044798764333,
+   "quantil999": 15.168791210599199,
+   "median": 2.1415298016861364,
+   "zusammengebrochen": 1,
+   "laeufe": 20
+  },
+  {
+   "rho": 0.95,
+   "regel": "Warteraum 50",
+   "zweiter_versuch": 0.010060900261648274,
+   "ohne_erfolg": 0.003515191222079232,
+   "quantil999": 9.484780005878335,
+   "median": 1.9640123999613095,
+   "zusammengebrochen": 0,
+   "laeufe": 20
+  },
+  {
+   "rho": 0.95,
+   "regel": "Verwerfen, Alter > 7",
+   "zweiter_versuch": 0.025597859620887294,
+   "ohne_erfolg": 0.0024207621073030093,
+   "quantil999": 24.727236910141386,
+   "median": 2.344982005205817,
+   "zusammengebrochen": 0,
+   "laeufe": 20
+  },
+  {
+   "rho": 0.95,
+   "regel": "neueste zuerst",
+   "zweiter_versuch": 0.09696684073438559,
+   "ohne_erfolg": 0.002951617312109488,
+   "quantil999": 33.05931507791143,
+   "median": 1.1517689616425066,
+   "zusammengebrochen": 0,
+   "laeufe": 20
+  }
+ ],
+ "gesamtgeduld": [
+  {
+   "regel": "ohne Wiederholungen, unbegrenzte Schlange",
+   "1|nachtraeglich": 855.7,
+   "1|verhalten": 855.7,
+   "2|nachtraeglich": 855.7,
+   "2|verhalten": 855.7,
+   "5|nachtraeglich": 855.7,
+   "5|verhalten": 855.7
+  },
+  {
+   "regel": "Warteraum 50, Abstand 0,01 D",
+   "1|nachtraeglich": 191.8,
+   "1|verhalten": 188.65,
+   "2|nachtraeglich": 189.2,
+   "2|verhalten": 189.2,
+   "5|nachtraeglich": 189.2,
+   "5|verhalten": 189.2
+  },
+  {
+   "regel": "Verwerfen, Alter > 7, Abstand 0,01 D",
+   "1|nachtraeglich": 391.2,
+   "1|verhalten": 185.25,
+   "2|nachtraeglich": 214.7,
+   "2|verhalten": 139.2,
+   "5|nachtraeglich": 69.7,
+   "5|verhalten": 69.7
+  },
+  {
+   "regel": "neueste zuerst, Abstand 0,01 D",
+   "1|nachtraeglich": 515.55,
+   "1|verhalten": 222.7,
+   "2|nachtraeglich": 299.75,
+   "2|verhalten": 180.8,
+   "5|nachtraeglich": 103.85,
+   "5|verhalten": 103.85
+  },
+  {
+   "regel": "Warteraum 50, Abstand 3 D",
+   "1|nachtraeglich": 292.95,
+   "1|verhalten": 199.45,
+   "2|nachtraeglich": 255.65,
+   "2|verhalten": 189.55,
+   "5|nachtraeglich": 125.8,
+   "5|verhalten": 105.85
+  },
+  {
+   "regel": "Verwerfen, Alter > 7, Abstand 3 D",
+   "1|nachtraeglich": 256.75,
+   "1|verhalten": 185.25,
+   "2|nachtraeglich": 248.35,
+   "2|verhalten": 189.4,
+   "5|nachtraeglich": 137.25,
+   "5|verhalten": 116.8
+  },
+  {
+   "regel": "neueste zuerst, Abstand 3 D",
+   "1|nachtraeglich": 361.5,
+   "1|verhalten": 222.7,
+   "2|nachtraeglich": 324.4,
+   "2|verhalten": 217.85,
+   "5|nachtraeglich": 176.85,
+   "5|verhalten": 142.35
+  }
+ ]
+}

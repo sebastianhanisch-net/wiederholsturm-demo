@@ -1,0 +1,534 @@
+{
+ "meta": {
+  "version": 1,
+  "tabelle": "kunde",
+  "laufzeit_s": 62,
+  "python": "3.14.6",
+  "numpy": "2.5.3",
+  "zufall": "numpy default_rng(SeedSequence([Zufalls-Seed, Zweck]))"
+ },
+ "stichprobe": {
+  "zeile": [
+   {
+    "erholt": 3,
+    "n": 3,
+    "verloren": 203.66666666666666,
+    "anteil": 0.03979649258057404,
+    "versuche_spaet": 1.0
+   },
+   {
+    "erholt": 3,
+    "n": 3,
+    "verloren": 77.66666666666667,
+    "anteil": 0.01518570479587882,
+    "versuche_spaet": 1.000239291696578
+   }
+  ]
+ },
+ "gewaehlt": {
+  "3|1.2": {
+   "kombi": {
+    "budget": "erfolg",
+    "b": 0.2,
+    "delay": 10.0,
+    "factor": 1.0,
+    "r": 1
+   },
+   "verloren": 161.4,
+   "ohne_wiederholungen": 161.4
+  },
+  "3|2.4": {
+   "kombi": {
+    "budget": "erfolg",
+    "b": 0.02,
+    "delay": 100.0,
+    "factor": 1.0,
+    "r": 1
+   },
+   "verloren": 853.8,
+   "ohne_wiederholungen": 828.8
+  },
+  "10|1.2": {
+   "kombi": {
+    "budget": "none",
+    "b": 0.0,
+    "delay": 100.0,
+    "factor": 1.0,
+    "r": 1
+   },
+   "verloren": 111.8,
+   "ohne_wiederholungen": 161.4
+  },
+  "10|2.4": {
+   "kombi": {
+    "budget": "erfolg",
+    "b": 0.02,
+    "delay": 300.0,
+    "factor": 1.0,
+    "r": 1
+   },
+   "verloren": 843.2,
+   "ohne_wiederholungen": 828.8
+  }
+ },
+ "bewertet": {
+  "3": [
+   {
+    "regel": "ohne Wiederholungen",
+    "kw": {
+     "r": 0
+    },
+    "verloren": [
+     66.2,
+     244.2,
+     983.4,
+     1893.2
+    ],
+    "erholt": [
+     20,
+     20,
+     20,
+     20
+    ]
+   },
+   {
+    "regel": "ohne Wiederholungen, Warteraum 0,5 c D",
+    "kw": {
+     "r": 0,
+     "K": 50
+    },
+    "verloren": [
+     46.5,
+     85.8,
+     217.6,
+     381.6
+    ],
+    "erholt": [
+     20,
+     20,
+     20,
+     20
+    ]
+   },
+   {
+    "regel": "naiv (3 Wiederholungen, 0,01 D)",
+    "kw": {},
+    "verloren": [
+     2390.5,
+     4362.9,
+     5061.6,
+     5342.1
+    ],
+    "erholt": [
+     10,
+     2,
+     0,
+     0
+    ]
+   },
+   {
+    "regel": "Kundenregel, abgestimmt bei Dosis 1,2",
+    "kw": {
+     "budget": "erfolg",
+     "b": 0.2,
+     "delay": 10.0,
+     "factor": 1.0,
+     "r": 1
+    },
+    "verloren": [
+     60.9,
+     263.1,
+     1012.6,
+     1923.5
+    ],
+    "erholt": [
+     20,
+     20,
+     20,
+     20
+    ]
+   },
+   {
+    "regel": "Kundenregel, abgestimmt bei Dosis 2,4",
+    "kw": {
+     "budget": "erfolg",
+     "b": 0.02,
+     "delay": 100.0,
+     "factor": 1.0,
+     "r": 1
+    },
+    "verloren": [
+     65.5,
+     264.5,
+     1008.1,
+     1918.4
+    ],
+    "erholt": [
+     20,
+     20,
+     20,
+     20
+    ]
+   },
+   {
+    "regel": "nur Zurückweichen (3 Wiederholungen, 10 D, verdoppelnd)",
+    "kw": {
+     "delay": 100.0,
+     "factor": 2.0
+    },
+    "verloren": [
+     65.6,
+     293.8,
+     1221.2,
+     2449.6
+    ],
+    "erholt": [
+     20,
+     20,
+     20,
+     20
+    ]
+   },
+   {
+    "regel": "Warteraum 0,5 c D, Abstand 0,01 D",
+    "kw": {
+     "K": 50
+    },
+    "verloren": [
+     44.8,
+     87.2,
+     225.2,
+     394.2
+    ],
+    "erholt": [
+     20,
+     20,
+     20,
+     20
+    ]
+   },
+   {
+    "regel": "Warteraum 0,5 c D, Abstand 3 D",
+    "kw": {
+     "K": 50,
+     "delay": 30.0
+    },
+    "verloren": [
+     27.4,
+     59.9,
+     195.9,
+     375.4
+    ],
+    "erholt": [
+     20,
+     20,
+     20,
+     20
+    ]
+   },
+   {
+    "regel": "Verwerfen mit Reserve 3, Abstand 0,01 D",
+    "kw": {
+     "drop": 7.0
+    },
+    "verloren": [
+     1.8,
+     14.7,
+     129.3,
+     301.7
+    ],
+    "erholt": [
+     20,
+     20,
+     20,
+     20
+    ]
+   },
+   {
+    "regel": "Verwerfen mit Reserve 3, Abstand 3 D",
+    "kw": {
+     "drop": 7.0,
+     "delay": 30.0
+    },
+    "verloren": [
+     22.7,
+     54.5,
+     205.2,
+     401.5
+    ],
+    "erholt": [
+     20,
+     20,
+     20,
+     20
+    ]
+   },
+   {
+    "regel": "neueste zuerst, Abstand 0,01 D",
+    "kw": {
+     "order": "lifo"
+    },
+    "verloren": [
+     15.0,
+     44.4,
+     161.9,
+     318.4
+    ],
+    "erholt": [
+     20,
+     20,
+     20,
+     20
+    ]
+   },
+   {
+    "regel": "neueste zuerst, Abstand 3 D",
+    "kw": {
+     "order": "lifo",
+     "delay": 30.0
+    },
+    "verloren": [
+     56.0,
+     91.2,
+     220.3,
+     378.8
+    ],
+    "erholt": [
+     20,
+     20,
+     20,
+     20
+    ]
+   }
+  ],
+  "10": [
+   {
+    "regel": "ohne Wiederholungen",
+    "kw": {
+     "r": 0
+    },
+    "verloren": [
+     66.2,
+     244.2,
+     983.4,
+     1893.2
+    ],
+    "erholt": [
+     20,
+     20,
+     20,
+     20
+    ]
+   },
+   {
+    "regel": "ohne Wiederholungen, Warteraum 0,5 c D",
+    "kw": {
+     "r": 0,
+     "K": 50
+    },
+    "verloren": [
+     46.5,
+     85.8,
+     217.6,
+     381.6
+    ],
+    "erholt": [
+     20,
+     20,
+     20,
+     20
+    ]
+   },
+   {
+    "regel": "naiv (3 Wiederholungen, 0,01 D)",
+    "kw": {},
+    "verloren": [
+     2390.3,
+     4581.1,
+     5061.6,
+     5342.1
+    ],
+    "erholt": [
+     10,
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "regel": "Kundenregel, abgestimmt bei Dosis 1,2",
+    "kw": {
+     "budget": "none",
+     "b": 0.0,
+     "delay": 100.0,
+     "factor": 1.0,
+     "r": 1
+    },
+    "verloren": [
+     40.1,
+     571.4,
+     5061.2,
+     5341.9
+    ],
+    "erholt": [
+     20,
+     19,
+     0,
+     0
+    ]
+   },
+   {
+    "regel": "Kundenregel, abgestimmt bei Dosis 2,4",
+    "kw": {
+     "budget": "erfolg",
+     "b": 0.02,
+     "delay": 300.0,
+     "factor": 1.0,
+     "r": 1
+    },
+    "verloren": [
+     61.5,
+     242.5,
+     1004.0,
+     1918.3
+    ],
+    "erholt": [
+     20,
+     20,
+     20,
+     20
+    ]
+   },
+   {
+    "regel": "nur Zurückweichen (3 Wiederholungen, 10 D, verdoppelnd)",
+    "kw": {
+     "delay": 100.0,
+     "factor": 2.0
+    },
+    "verloren": [
+     39.9,
+     892.0,
+     5061.2,
+     5341.9
+    ],
+    "erholt": [
+     20,
+     17,
+     0,
+     0
+    ]
+   },
+   {
+    "regel": "Warteraum 0,5 c D, Abstand 0,01 D",
+    "kw": {
+     "K": 50
+    },
+    "verloren": [
+     44.8,
+     87.2,
+     225.2,
+     394.2
+    ],
+    "erholt": [
+     20,
+     20,
+     20,
+     20
+    ]
+   },
+   {
+    "regel": "Warteraum 0,5 c D, Abstand 3 D",
+    "kw": {
+     "K": 50,
+     "delay": 30.0
+    },
+    "verloren": [
+     0.0,
+     0.1,
+     10.4,
+     92.0
+    ],
+    "erholt": [
+     20,
+     20,
+     20,
+     20
+    ]
+   },
+   {
+    "regel": "Verwerfen mit Reserve 3, Abstand 0,01 D",
+    "kw": {
+     "drop": 7.0
+    },
+    "verloren": [
+     0.5,
+     5.2,
+     92.8,
+     269.4
+    ],
+    "erholt": [
+     20,
+     20,
+     20,
+     20
+    ]
+   },
+   {
+    "regel": "Verwerfen mit Reserve 3, Abstand 3 D",
+    "kw": {
+     "drop": 7.0,
+     "delay": 30.0
+    },
+    "verloren": [
+     0.0,
+     0.1,
+     15.2,
+     119.3
+    ],
+    "erholt": [
+     20,
+     20,
+     20,
+     20
+    ]
+   },
+   {
+    "regel": "neueste zuerst, Abstand 0,01 D",
+    "kw": {
+     "order": "lifo"
+    },
+    "verloren": [
+     3.5,
+     22.1,
+     123.5,
+     270.7
+    ],
+    "erholt": [
+     20,
+     20,
+     20,
+     20
+    ]
+   },
+   {
+    "regel": "neueste zuerst, Abstand 3 D",
+    "kw": {
+     "order": "lifo",
+     "delay": 30.0
+    },
+    "verloren": [
+     0.5,
+     1.7,
+     17.6,
+     108.5
+    ],
+    "erholt": [
+     20,
+     20,
+     20,
+     20
+    ]
+   }
+  ]
+ }
+}
