@@ -43,7 +43,7 @@ def test_fassung_d_hat_nur_nuetzliche_server_zeit():
     for i in range(20):
         p = zufalls_params(i).mit(aufgeben="bis_beginn")
         l = lauf(p, i)
-        assert 0.0 <= l.arbeit - l.nuetzlich <= 30.0 * p.c, i
+        assert -1e-9 <= l.arbeit - l.nuetzlich <= 30.0 * p.c, i  # beide Summen getrennt aufaddiert: Rundung bis 1e-12 möglich
         if p.service != "hyper":
             assert l.nuetzlich == pytest.approx(l.arbeit, rel=0.03, abs=8.0 * p.c), i
 
