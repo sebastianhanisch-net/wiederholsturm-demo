@@ -58,14 +58,18 @@ GRENZEN = """
 """
 
 QUELLEN = """
-| Quelle | Was daraus verwendet wird | Wie gelesen |
-|---|---|---|
-| Huang u. a., „Metastable Failures in the Wild“, OSDI 2022 | 22 Vorfälle in 11 Organisationen; mindestens 4 von 15 großen AWS-Ausfällen eines Jahrzehnts (Literaturzahl, keine eigene Messung) | Kurzfassungsseite über ein Abrufwerkzeug gelesen, nicht im Volltext geprüft |
-| Google, SRE Book, „Addressing Cascading Failures“ | kleine Warteschlangen, LIFO oder CoDel, Weitergabe der Frist, Wiederholbudget, Zurückweichen mit Zufallsabstand; nennt das Neuladen durch Nutzer | über ein Abrufwerkzeug gelesen, nicht im Volltext geprüft |
-| M. Brooker, Blog „backoff“, 2022 | Zurückweichen hilft nach der Zusammenfassung bei kurzen Spitzen, nicht bei langer Überlast | über ein Abrufwerkzeug gelesen, nicht im Volltext geprüft; Titel und Adresse des Beitrags sind nicht festgehalten |
-| Bronson u. a., „Metastable Failures in Distributed Systems“, HotOS 2021 | nur der Begriff | aus der Literatur bekannt, nicht gelesen |
-| Alvaro u. a., arXiv 2510.03551; Habibi u. a., arXiv 2309.16181 | Alvaro u. a.: Markov-Ketten-Modelle metastabiler Ausfälle; Habibi u. a.: Warteschlangenmodell metastabiler Ausfälle in replizierten Speichersystemen | aus der Literatur bekannt, nicht gelesen; ihr Modell ist nicht nachgerechnet |
-| Google, SRE Book, „Handling Overload“; AWS Builders' Library (load shedding; timeouts, retries and backoff) | Abhilfen als bekannt | aus der Literatur bekannt, nicht gelesen |
+| Quelle | Was daraus verwendet wird |
+|---|---|
+| [Bronson u. a., „Metastable Failures in Distributed Systems“, HotOS 2021](https://sigops.org/s/conferences/hotos/2021/papers/hotos21-s11-bronson.pdf) | Begriff und Muster: Ein Auslöser bringt einen offenen Dienst in einen schlechten Zustand, der nach dem Ende des Auslösers bleibt, getragen etwa von Wiederholungen. |
+| [Huang u. a., „Metastable Failures in the Wild“, OSDI 2022](https://www.usenix.org/conference/osdi22/presentation/huang-lexiang) | 22 Ausfälle in 11 Organisationen; mindestens 4 von 15 großen AWS-Ausfällen eines Jahrzehnts; in über 50 % der untersuchten Fälle halten Wiederholungen den Zustand aufrecht (Literaturzahlen, keine eigene Messung). |
+| [Alvaro u. a., arXiv 2510.03551](https://arxiv.org/abs/2510.03551) | Markov-Ketten-Modelle metastabiler Ausfälle in Anfrage-Antwort-Systemen. |
+| [Habibi u. a., arXiv 2309.16181](https://arxiv.org/abs/2309.16181) | Warteschlangenmodell metastabiler Ausfälle in replizierten Speichersystemen. |
+| [Google, SRE Book, „Addressing Cascading Failures“](https://sre.google/sre-book/addressing-cascading-failures/) | Kleine Warteschlangen, LIFO oder CoDel, Weitergabe der Frist, Wiederholbudget, Zurückweichen mit Zufallsabstand. |
+| [Google, SRE Book, „Handling Overload“](https://sre.google/sre-book/handling-overload/) | Wiederholbudget je Anfrage und je Client, Drosselung beim Client. |
+| [M. Brooker, „What is Backoff For?“, Blog 2022](https://brooker.co.za/blog/2022/08/11/backoff.html) | Zurückweichen hilft bei kurzen Lastspitzen; bei langer Überlast durch sehr viele unabhängige Clients senkt es die Gesamtarbeit nicht. |
+| AWS Builders' Library: [„Timeouts, retries, and backoff with jitter“](https://aws.amazon.com/builders-library/timeouts-retries-and-backoff-with-jitter/) und [„Using load shedding to avoid overload“](https://aws.amazon.com/builders-library/using-load-shedding-to-avoid-overload/) | Zurückweichen mit Zufallsabstand und begrenzte Wiederholungen; zu lange wartende Anfragen verwerfen, wenn das Protokoll es zulässt neueste zuerst. |
+
+Die Modelle dieser Arbeiten sind nicht nachgerechnet.
 
 **Bekannt, nicht neu:** Metastabile Ausfälle durch Wiederholungen und die Abhilfen (Verwerfen, LIFO, kurze Warteschlangen) sind in der Literatur beschrieben. Diese Demo beansprucht keine Neuheit;
 sie macht die Bedingungen und die Voraussetzung nachrechenbar.

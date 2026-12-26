@@ -60,7 +60,7 @@ Die Zahlen oben stammen aus einer Neu-Messung mit dem Code dieser Demo (neue Zuf
 * Zufälliges Zeitlimit, Warteschlange 50: 19 statt 20 von 20 Läufen.
 * Verlorene Anfragen sind im Mittel etwa 8 bis 10 % niedriger als in der ersten Rechnung (anderes Zählfenster und andere Zufalls-Seeds).
 * Last 95 % ohne Regel: 41 % statt 50 % gescheiterter Anfragen; ein Lauf von 20 hat im Messfenster keinen einzigen Erfolg (das 99,9-%-Quantil ist dort nur über die übrigen 19 Läufe gebildet).
-* Zeitlimit „fest“ bei Fassung C: 21 von 27 wie zuvor. Nicht gemessen und deshalb nicht genannt: Zurückweichen mit Grundabstand 30 D beim 60-s-Ansturm.
+* Zeitlimit „fest“ bei Fassung C: 21 von 27 wie zuvor. Der Grundabstand 30 D gehört zum Suchraum der Kundenregeln; die bei G = 10 D und Dosis 2,4 (60 s Ansturm) abgestimmte Regel benutzt ihn mit einer Wiederholung. Wie mehrfaches Zurückweichen mit diesem Grundabstand abschneidet, ist nicht berichtet (`test_grundabstand_30_d_ist_im_suchraum_und_in_einer_gewaehlten_regel`).
 * Die kurze Warteschlange wirkt auch ohne Wiederholungen (siehe Tabelle); das war in der ersten Rechnung ein Nebenbefund und ist hier Teil der Aussage über „wo man bremst“.
 
 ## Ehrliche Grenzen
@@ -72,7 +72,7 @@ Die Zahlen oben stammen aus einer Neu-Messung mit dem Code dieser Demo (neue Zuf
 * **Die Näherung S\*** hat keinen Beweis; für knappe Zeitlimits gilt sie nicht (siehe oben). Die Aussagen zur Dosisgrenze setzen voraus, dass eine längere Ansturmdauer nicht seltener hängt; bei 50 und mehr Servern nur 10 Läufe.
 * **Zahlen aus Zufallsläufen** sind Zählungen über die genannten Zufalls-Seeds, keine Wahrscheinlichkeiten; „kein Unterschied“ heißt höchstens: unter der genannten Zahl der Läufe nicht aufgelöst.
 * **Kein Optimum:** Es wird nie „die beste Regel“ behauptet, nur, was von den geprüften Regeln in den gemessenen Lagen geschieht.
-* **Quellen:** Huang u. a. (OSDI 2022), das SRE Book (Kapitel zu kaskadierenden Ausfällen) und M. Brooker (Blog 2022) wurden über ein Abrufwerkzeug in Zusammenfassung gelesen, nicht im Volltext geprüft. Bronson u. a. (HotOS 2021), Alvaro u. a. (arXiv 2510.03551), Habibi u. a. (arXiv 2309.16181), „Handling Overload“ und die AWS Builders' Library sind aus der Literatur bekannt, nicht gelesen. Ihre Modelle sind nicht nachgerechnet; ein Literaturwert-Test existiert deshalb nicht. Bekannt, nicht neu: metastabile Ausfälle durch Wiederholungen und die Abhilfen; die Demo beansprucht keine Neuheit.
+* **Quellen:** [Bronson u. a., „Metastable Failures in Distributed Systems“, HotOS 2021](https://sigops.org/s/conferences/hotos/2021/papers/hotos21-s11-bronson.pdf) (Begriff und Muster), [Huang u. a., „Metastable Failures in the Wild“, OSDI 2022](https://www.usenix.org/conference/osdi22/presentation/huang-lexiang) (22 Ausfälle in 11 Organisationen, in über 50 % mit Wiederholungen als Ursache des Fortbestehens), [Alvaro u. a., arXiv 2510.03551](https://arxiv.org/abs/2510.03551) und [Habibi u. a., arXiv 2309.16181](https://arxiv.org/abs/2309.16181) (Modelle metastabiler Ausfälle), [Google, SRE Book, „Addressing Cascading Failures“](https://sre.google/sre-book/addressing-cascading-failures/) und [Google, SRE Book, „Handling Overload“](https://sre.google/sre-book/handling-overload/), [M. Brooker, „What is Backoff For?“, Blog 2022](https://brooker.co.za/blog/2022/08/11/backoff.html) sowie die AWS Builders' Library ([„Timeouts, retries, and backoff with jitter“](https://aws.amazon.com/builders-library/timeouts-retries-and-backoff-with-jitter/), [„Using load shedding to avoid overload“](https://aws.amazon.com/builders-library/using-load-shedding-to-avoid-overload/)) für die bekannten Abhilfen. Ihre Modelle sind nicht nachgerechnet; ein Literaturwert-Test existiert deshalb nicht. Bekannt, nicht neu: metastabile Ausfälle durch Wiederholungen und die Abhilfen; die Demo beansprucht keine Neuheit.
 
 ## Verifikation
 
@@ -110,7 +110,7 @@ Die Zahlen oben stammen aus einer Neu-Messung mit dem Code dieser Demo (neue Zuf
 
 ## Bewusst nicht umgesetzt
 
-Feste Nutzerzahl (geschlossenes System); mehrere Dienststufen hintereinander; Erkennen doppelter Anfragen; Circuit Breaker, CoDel, automatisches Hochskalieren; Prioritäten; menschliches Neuladeverhalten; Kosten; ein Optimierungsverfahren für Zulassung oder Reihenfolge; ein PDF-Export; Aussagen über reale Systeme. Zurückweichen mit sehr langem Grundabstand (30 D) ist nicht gemessen.
+Feste Nutzerzahl (geschlossenes System); mehrere Dienststufen hintereinander; Erkennen doppelter Anfragen; Circuit Breaker, CoDel, automatisches Hochskalieren; Prioritäten; menschliches Neuladeverhalten; Kosten; ein Optimierungsverfahren für Zulassung oder Reihenfolge; ein PDF-Export; Aussagen über reale Systeme. Für mehrfaches Zurückweichen mit Grundabstand 30 D gibt es keinen berichteten Wert.
 
 ## Nachbar-Demos
 
@@ -140,7 +140,7 @@ pip install -r requirements-dev.txt
 pytest tests/ -v
 ```
 
-Die Suite umfasst **301 Tests**.
+Die Suite umfasst **302 Tests**.
 
 Gebaut mit Streamlit, Plotly, NumPy, SciPy und pandas.
 

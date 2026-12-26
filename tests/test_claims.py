@@ -6,6 +6,7 @@ import pytest
 import wds_evaluation as E
 import wds_formeln as F
 import wds_frozen as FZ
+import wds_messung as M
 from wds_engine import Params
 
 REGELN = ["naiv", "ohne Wiederholungen", "Warteraum 50", "Verwerfen ohne Reserve", "Verwerfen mit Reserve 1", "Verwerfen mit Reserve 3", "neueste zuerst",
@@ -141,6 +142,13 @@ def test_kundenseite_gesamtgeduld_drei_d_kein_nennenswerter_gewinn():
     for regel in ("Kundenregel, abgestimmt bei Dosis 1,2", "Kundenregel, abgestimmt bei Dosis 2,4"):
         z = FZ.kunde_zeile(3, regel)
         assert all(v > 0.9 * o for v, o in zip(z["verloren"], ohne)) and z["erholt"] == [20] * 4
+
+
+def test_grundabstand_30_d_ist_im_suchraum_und_in_einer_gewaehlten_regel():
+    """README: Die bei G = 10 D und Dosis 2,4 abgestimmte Regel benutzt den Grundabstand 30 D (300 s) mit einer Wiederholung."""
+    assert 30.0 in M.KUNDE_ABSTAENDE
+    z = FZ.kunde_zeile(10, "Kundenregel, abgestimmt bei Dosis 2,4")
+    assert (z["kw"]["delay"], z["kw"]["r"]) == (300.0, 1)
 
 
 def test_kundenseite_gesamtgeduld_zehn_d_gewinnt_klein_und_kippt_gross():
